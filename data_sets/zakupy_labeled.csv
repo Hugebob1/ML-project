@@ -1,0 +1,1501 @@
+id,text,merchant,amount_pln,date,category,category_id,split
+30,wpadłem po woda mineralna do netto.,Netto,14.15,2025-06-20 16:42,napoje,0,train
+628,kupiłem pasta do zębów w super-pharm.,Super-Pharm,169.27,2025-07-17 04:32,zdrowie_uroda,4,train
+1061,ubrania: skarpety (Answear),Answear,208.82,2025-01-19 10:55,odziez_obuwie,7,train
+1451,Plus – telewizja.,Plus,233.85,2025-02-19 15:33,uslugi_oplaty,9,train
+68,carrefour market – herbata mrożona,Carrefour Market,13.04,2025-01-26 11:00,napoje,0,val
+1077,kupiłem czapka w H&M,H&M,538.55,2025-02-26 03:39,odziez_obuwie,7,val
+474,zatankowałem myjnia automatyczna na norauto!,Norauto,319.9,2025-07-01 18:45,pojazdy_paliwo,3,train
+685,suplement: witamina D (Drogeria Natura),Drogeria Natura,29.31,2025-03-29 23:48,zdrowie_uroda,4,val
+82,zakup napój izotoniczny w Żabka Nano x2!,Żabka Nano,5.12,2024-12-25 12:17,napoje,0,train
+1426,opłata: prąd (HBO Max).,HBO Max,298.87,2025-04-08 08:33,uslugi_oplaty,9,val
+1147,4F – bluza,4F,44.19,2025-07-25 02:31,odziez_obuwie,7,train
+518,płyn chłodniczy samochodowy z Orlen Paczka.,Orlen Paczka,364.48,2025-01-29 21:13,pojazdy_paliwo,3,val
+4,zakup energetyk w kaufland,Kaufland,3.21,2025-08-15 02:33,napoje,0,train
+901,bilet/abonament: komiks (Steam) 20l.,Steam,27.72,2025-08-10 16:52,rozrywka,6,train
+351,zakup ręczniki papierowe (sklep: Castorama) duże!,Castorama,42.04,2025-06-28 22:53,dom_chemia,2,train
+1223,bilet: przejazd (FlixBus),FlixBus,48.22,2025-09-29 19:50,transport_publiczny,8,train
+297,kolacja pizza kupiona w Pyszne.pl :),Pyszne.pl,36.59,2025-08-06 20:20,jedzenie,1,train
+1207,przejazd Bolt: opłata za bagaż 1l.,Bolt,35.42,2025-01-17 00:20,transport_publiczny,8,val
+742,apteka Drogeria Natura – plasterki małe :),Drogeria Natura,59.19,2024-10-11 22:50,zdrowie_uroda,4,train
+19,zakup tonik w Carrefour Drive.,Carrefour Drive,7.7,2025-01-12 00:20,napoje,0,train
+257,kolacja wrap kupiona w Żabka bez cukru :),Żabka,8.62,2025-01-04 15:10,jedzenie,1,val
+638,apteka Ziko Apteka – witamina D!,Ziko Apteka,134.56,2025-03-28 09:11,zdrowie_uroda,4,train
+568,zatankowałem wycieraczki na Orlen Paczka.,Orlen Paczka,326.64,2024-11-17 05:31,pojazdy_paliwo,3,train
+374,chemia domowa: papier toaletowy – Auchan :),Auchan,13.2,2025-07-19 09:51,dom_chemia,2,val
+1208,bilet: bilet jednorazowy (skm) :),SKM,24.2,2025-02-27 05:18,transport_publiczny,8,train
+1051,zakup: pasek w Cropp duże!,Cropp,61.21,2025-08-25 13:51,odziez_obuwie,7,train
+309,kupiłem papier toaletowy w Leroy Merlin,Leroy Merlin,47.89,2025-05-28 12:04,dom_chemia,2,train
+918,bilet/abonament: bilet na koncert (multikino),Multikino,74.05,2025-06-26 16:45,rozrywka,6,val
+567,kupiłem adBlue w Circle K!,Circle K,17.17,2024-10-18 03:05,pojazdy_paliwo,3,train
+1462,Plus – telewizja,Plus,27.64,2025-03-22 07:30,uslugi_oplaty,9,train
+370,chemia domowa: worki na śmieci – Rossmann :),Rossmann,42.65,2025-06-04 23:08,dom_chemia,2,train
+1289,transport: opłata za bagaż – Koleje Mazowieckie!,Koleje Mazowieckie,13.91,2024-12-08 02:18,transport_publiczny,8,train
+38,carrefour drive – woda mineralna x2.,Carrefour Drive,12.14,2025-03-08 18:40,napoje,0,train
+185,obiad: pierogi w Pyszne.pl 20l!,Pyszne.pl,14.38,2025-08-27 00:16,jedzenie,1,train
+1060,ubrania: spodnie (zara).,Zara,575.86,2025-01-20 08:07,odziez_obuwie,7,train
+640,kosmetyki: pasta do zębów – Super-Pharm 20l!,Super-Pharm,48.48,2025-04-10 12:46,zdrowie_uroda,4,train
+1162,kupiłem t-shirt w house!,House,114.9,2024-10-09 21:15,odziez_obuwie,7,train
+239,obiad: makaron w Burger King,Burger King,9.68,2024-10-30 00:48,jedzenie,1,train
+380,zakup proszek do prania (sklep: Drogeria Natura),Drogeria Natura,17.12,2025-06-23 13:12,dom_chemia,2,train
+524,zatankowałem paliwo Pb95 na amic!,Amic,389.21,2025-05-12 06:19,pojazdy_paliwo,3,train
+597,myjnia automatyczna samochodowy z Inter Cars!,Inter Cars,286.35,2025-06-26 14:20,pojazdy_paliwo,3,train
+645,suplement: szampon (Douglas)!,Douglas,68.15,2025-09-27 17:27,zdrowie_uroda,4,train
+543,serwis/eksploatacja: wycieraczki – lotos 2 szt.,Lotos,378.4,2025-01-11 11:21,pojazdy_paliwo,3,train
+539,Amic – paliwo ON do auta (promocja)!,Amic,350.66,2025-06-22 10:56,pojazdy_paliwo,3,train
+1116,ubrania: sukienka (Deichmann).,Deichmann,303.88,2025-09-09 02:08,odziez_obuwie,7,train
+1413,abonament inPost: telefon 20l!,inPost,272.17,2025-04-19 13:47,uslugi_oplaty,9,train
+668,Cefarm: plasterki!,Cefarm,125.22,2025-09-13 19:16,zdrowie_uroda,4,train
+1128,House – pasek 20l!,House,171.05,2025-02-01 16:54,odziez_obuwie,7,train
+1386,rachunek za hosting – Canal+ 1l!,Canal+,394.21,2025-01-17 02:57,uslugi_oplaty,9,train
+1107,obuwie/odzież: pasek – H&M duże,H&M,370.27,2025-02-26 07:51,odziez_obuwie,7,train
+1341,podróż jakdojade – opłata za bagaż x2 :),Jakdojade,270.06,2025-01-25 06:39,transport_publiczny,8,train
+1035,Cinema City – gra wideo :),Cinema City,29.04,2025-01-07 09:41,rozrywka,6,train
+808,sprzęt: ładowarka (Neonet).,Neonet,1197.02,2025-07-12 19:14,elektronika,5,train
+1461,opłata: przechowalnia paczek (PGE),PGE,365.16,2025-08-14 00:16,uslugi_oplaty,9,train
+1488,rachunek za internet – Orange duże!,Orange,300.0,2025-06-16 04:34,uslugi_oplaty,9,train
+1102,zakup: koszula w adidas.,Adidas,557.05,2025-06-26 19:26,odziez_obuwie,7,train
+1500,usługa: kurier – PGE duże.,PGE,225.43,2025-01-26 05:10,uslugi_oplaty,9,train
+876,akcesoria: słuchawki z komputronik :),Komputronik,905.65,2025-04-16 19:51,elektronika,5,val
+319,płyn do płukania z IKEA,IKEA,43.59,2025-09-26 06:14,dom_chemia,2,train
+967,subskrypcja empik go: ebook,Empik Go,196.42,2025-04-16 09:35,rozrywka,6,train
+1379,usługa: internet – inPost małe,inPost,13.33,2025-04-21 01:18,uslugi_oplaty,9,train
+342,chemia domowa: proszek do prania – Leroy Merlin,Leroy Merlin,7.4,2025-08-31 07:30,dom_chemia,2,train
+330,zakup żel do WC (sklep: Hebe) x2 :),Hebe,6.51,2025-06-23 04:51,dom_chemia,2,train
+489,kupiłem adBlue w orlen paczka!,Orlen Paczka,249.92,2024-10-23 13:04,pojazdy_paliwo,3,train
+345,kupiłem żel do WC w lidl!,Lidl,47.43,2025-01-21 00:31,dom_chemia,2,train
+1483,rachunek za hosting – Canal+ :),Canal+,156.18,2025-04-29 08:02,uslugi_oplaty,9,train
+200,obiad: sushi w Żabka :),Żabka,33.94,2025-04-28 23:26,jedzenie,1,train
+1288,bilet: bilet miesięczny (jakdojade) 20l.,Jakdojade,30.45,2025-04-04 20:04,transport_publiczny,8,train
+872,zamówiłem karta pamięci 128GB w Komputronik małe :),Komputronik,1091.07,2025-02-18 09:12,elektronika,5,train
+1322,Koleje Mazowieckie – bilet dobowy :),Koleje Mazowieckie,177.61,2024-11-11 19:06,transport_publiczny,8,train
+187,Auchan – makaron na wynos!,Auchan,49.27,2025-01-16 07:20,jedzenie,1,train
+1474,opłata: telefon (Poczta Polska) (promocja)!,Poczta Polska,223.38,2025-04-24 13:20,uslugi_oplaty,9,train
+939,bilet/abonament: gra wideo (GOG).,GOG,106.83,2025-01-25 17:43,rozrywka,6,train
+626,apteka Sephora – witamina D.,Sephora,29.06,2025-05-12 14:12,zdrowie_uroda,4,train
+776,akcesoria: ładowarka z neonet,Neonet,877.02,2025-05-23 08:55,elektronika,5,train
+1196,obuwie/odzież: skarpety – Reserved małe!,Reserved,401.06,2025-01-04 12:45,odziez_obuwie,7,train
+951,bilet/abonament: bilet na koncert (Spotify) :),Spotify,126.05,2025-04-04 03:36,rozrywka,6,train
+667,kupiłem witamina D w Apteka Gemini.,Apteka Gemini,87.91,2025-02-01 16:19,zdrowie_uroda,4,train
+272,obiad: zupa w Żabka Cafe małe!,Żabka Cafe,15.22,2025-05-02 05:56,jedzenie,1,train
+788,Allegro – słuchawki małe.,Allegro,976.04,2024-11-03 10:20,elektronika,5,train
+513,adBlue samochodowy z Lotos!,Lotos,293.83,2024-10-30 05:40,pojazdy_paliwo,3,train
+432,chemia domowa: ręczniki papierowe – Hebe :),Hebe,49.15,2025-01-03 04:31,dom_chemia,2,train
+1091,kupiłem t-shirt w Reserved.,Reserved,211.03,2024-12-15 01:12,odziez_obuwie,7,train
+1286,Koleje Mazowieckie – bilet semestralny.,Koleje Mazowieckie,251.68,2024-11-09 07:40,transport_publiczny,8,train
+940,subskrypcja Spotify: bilet do kina!,Spotify,100.77,2025-03-31 17:42,rozrywka,6,train
+774,sprzęt: klawiatura (Allegro).,Allegro,123.49,2024-12-22 13:24,elektronika,5,train
+633,Super-Pharm: płyn micelarny premium,Super-Pharm,55.08,2024-11-14 14:45,zdrowie_uroda,4,train
+1425,rachunek za telewizja – Veolia 20l,Veolia,136.56,2024-10-10 18:11,uslugi_oplaty,9,train
+621,kosmetyki: maska do włosów – doz.pl.,DOZ.pl,114.58,2025-02-18 09:08,zdrowie_uroda,4,train
+242,Żabka Cafe – wrap na wynos.,Żabka Cafe,20.32,2025-07-21 16:54,jedzenie,1,train
+212,obiad: kanapka w Sphinx :),Sphinx,35.32,2025-04-26 08:58,jedzenie,1,train
+460,serwis/eksploatacja: myjnia automatyczna – moya,Moya,338.3,2025-07-23 21:15,pojazdy_paliwo,3,train
+402,płyn do płukania z biedronka (promocja)!,Biedronka,52.98,2024-12-05 22:17,dom_chemia,2,train
+1456,Poczta Polska – hosting duże :),Poczta Polska,305.2,2024-11-08 08:09,uslugi_oplaty,9,train
+690,Hebe: plasterki (promocja).,Hebe,29.51,2025-07-19 23:18,zdrowie_uroda,4,train
+1480,rachunek za kurier – orange!,Orange,395.12,2025-07-30 18:05,uslugi_oplaty,9,train
+3,butelka cola z Carrefour Express,Carrefour Express,11.86,2025-07-13 16:00,napoje,0,train
+1206,podróż Bolt – bilet weekendowy 1l,Bolt,285.66,2025-05-24 06:26,transport_publiczny,8,train
+650,kupiłem odżywka w Drogeria Natura :),Drogeria Natura,82.61,2025-09-03 05:35,zdrowie_uroda,4,train
+336,ręczniki papierowe z Lidl.,Lidl,34.98,2025-06-06 12:15,dom_chemia,2,train
+435,chemia domowa: proszek do prania – Pepco!,Pepco,53.51,2024-12-20 02:12,dom_chemia,2,train
+843,akcesoria: karta pamięci 128GB z media markt.,Media Markt,594.06,2025-04-23 10:01,elektronika,5,train
+576,kupiłem myjnia automatyczna w lotos :),Lotos,63.63,2025-06-27 07:25,pojazdy_paliwo,3,train
+427,kupiłem tabletki do zmywarki w Castorama :),Castorama,59.68,2025-01-28 21:38,dom_chemia,2,train
+896,"zamówiłem monitor 24"" w Komputronik :)",Komputronik,1087.93,2025-02-09 03:37,elektronika,5,train
+848,kupiono klawiatura – x-kom :),x-kom,77.06,2025-02-07 19:09,elektronika,5,train
+426,Hebe – worki na śmieci do domu,Hebe,55.42,2025-02-14 23:45,dom_chemia,2,test
+1034,bilet/abonament: płyta CD (GOG) (promocja)!,GOG,165.32,2024-10-16 19:15,rozrywka,6,train
+118,kupiłem sok pomarańczowy w Biedronka 20l,Biedronka,3.26,2025-01-01 10:03,napoje,0,train
+894,kupiono mysz bezprzewodowa – Samsung Brand Store 2 szt..,Samsung Brand Store,1236.13,2025-03-11 01:35,elektronika,5,train
+1306,podróż PKP Intercity – bilet miesięczny.,PKP Intercity,287.68,2025-03-02 09:17,transport_publiczny,8,train
+1078,kupiłem buty sportowe w Deichmann :),Deichmann,328.27,2025-07-12 16:00,odziez_obuwie,7,train
+472,zatankowałem płyn do spryskiwaczy na Lotos premium!,Lotos,31.81,2025-05-24 08:54,pojazdy_paliwo,3,train
+866,Neonet – klawiatura,Neonet,1235.13,2025-01-10 07:23,elektronika,5,train
+529,kupiłem wycieraczki w orlen paczka,Orlen Paczka,108.79,2024-11-11 05:15,pojazdy_paliwo,3,train
+1329,przejazd Uber: bilet miesięczny.,Uber,152.18,2025-01-04 02:13,transport_publiczny,8,train
+178,kolacja pierogi kupiona w Burger King.,Burger King,49.66,2025-02-28 12:00,jedzenie,1,train
+1331,przejazd ZTM Warszawa: bilet weekendowy,ZTM Warszawa,116.86,2024-11-03 01:01,transport_publiczny,8,train
+702,suplement: szampon (Douglas).,Douglas,45.58,2025-08-21 20:33,zdrowie_uroda,4,train
+928,kupiłem gra wideo w Spotify,Spotify,108.97,2025-03-04 17:35,rozrywka,6,train
+1055,obuwie/odzież: czapka – Cropp 1l :),Cropp,377.14,2025-06-13 02:16,odziez_obuwie,7,train
+230,obiad: zestaw obiadowy w Subway,Subway,35.33,2025-01-05 16:04,jedzenie,1,train
+775,sprzęt: klawiatura (Morele.net),Morele.net,22.96,2025-01-17 19:03,elektronika,5,train
+452,paliwo Pb95 samochodowy z autozone pl małe.,AutoZone PL,384.45,2025-07-22 04:44,pojazdy_paliwo,3,test
+392,chemia domowa: płyn do płukania – lidl (promocja).,Lidl,52.41,2024-12-21 08:44,dom_chemia,2,train
+92,butelka woda gazowana z Netto bez cukru!,Netto,14.06,2025-02-20 15:56,napoje,0,train
+1195,ubrania: bluza (Reserved) x2,Reserved,178.27,2024-11-25 01:56,odziez_obuwie,7,test
+170,obiad: kanapka w KFC :),KFC,11.27,2025-01-20 18:53,jedzenie,1,train
+799,kupiono pendrive 64GB – Apple Store :),Apple Store,1209.89,2025-08-20 10:19,elektronika,5,train
+1028,bilet/abonament: bilet do kina (Netflix) (promocja).,Netflix,175.94,2025-09-06 18:12,rozrywka,6,train
+703,suplement: ibuprofen (Rossmann),Rossmann,182.42,2025-04-02 02:18,zdrowie_uroda,4,test
+900,zamówiłem mysz bezprzewodowa w Media Markt :),Media Markt,1470.56,2025-06-21 02:23,elektronika,5,train
+957,subskrypcja empik go: planszówka,Empik Go,101.61,2024-12-31 07:12,rozrywka,6,train
+739,suplement: żel pod prysznic (Douglas).,Douglas,69.53,2025-09-18 20:25,zdrowie_uroda,4,train
+945,subskrypcja empik: gra wideo małe :),Empik,134.36,2025-02-25 09:16,rozrywka,6,train
+917,subskrypcja Steam: abonament,Steam,19.25,2025-03-24 07:28,rozrywka,6,train
+234,McDonald's – burger na wynos,McDonald's,10.36,2025-04-09 16:23,jedzenie,1,train
+207,żabka cafe – wrap na wynos.,Żabka Cafe,38.87,2025-01-16 21:53,jedzenie,1,train
+18,zakup sok pomarańczowy w Carrefour Market!,Carrefour Market,5.45,2024-11-27 01:14,napoje,0,train
+1485,abonament Play: kurier,Play,280.65,2025-03-19 19:45,uslugi_oplaty,9,test
+714,kupiłem maska do włosów w DOZ.pl.,DOZ.pl,60.12,2024-10-10 16:04,zdrowie_uroda,4,train
+1296,podróż FlixBus – przejazd!,FlixBus,229.66,2025-01-17 11:01,transport_publiczny,8,train
+1471,usługa: prąd – Canal+ bez cukru!,Canal+,309.73,2025-04-24 12:51,uslugi_oplaty,9,train
+1276,przejazd ZTM Warszawa: bilet weekendowy.,ZTM Warszawa,152.33,2025-09-26 19:10,transport_publiczny,8,train
+1492,Play – abonament małe :),Play,157.95,2025-07-08 13:50,uslugi_oplaty,9,train
+480,kupiłem płyn do spryskiwaczy w AutoZone PL x2.,AutoZone PL,243.33,2024-12-29 01:11,pojazdy_paliwo,3,train
+682,kosmetyki: witamina D – DOZ.pl 20l,DOZ.pl,195.47,2025-02-08 09:32,zdrowie_uroda,4,train
+258,zamówiłem makaron przez Auchan :),Auchan,49.92,2025-07-04 10:29,jedzenie,1,test
+76,butelka cola z carrefour.,Carrefour,14.75,2025-06-26 05:13,napoje,0,train
+493,kupiłem adBlue w BP.,BP,280.73,2025-03-23 19:57,pojazdy_paliwo,3,train
+415,proszek do prania z Pepco duże,Pepco,51.09,2024-10-20 21:38,dom_chemia,2,train
+1251,transport: bilet jednorazowy – ZTM Poznań premium.,ZTM Poznań,236.08,2025-02-27 21:40,transport_publiczny,8,test
+240,obiad: kanapka w max premium burgers :),Max Premium Burgers,39.08,2024-10-08 13:12,jedzenie,1,train
+1104,kupiłem spodnie w ccc,CCC,218.9,2024-12-24 18:09,odziez_obuwie,7,train
+1057,H&M – buty sportowe!,H&M,172.9,2025-08-11 12:04,odziez_obuwie,7,train
+1190,ubrania: kurtka (adidas),Adidas,399.11,2025-08-25 05:53,odziez_obuwie,7,train
+1053,ubrania: t-shirt (new balance)!,New Balance,309.43,2025-09-28 01:34,odziez_obuwie,7,train
+1072,obuwie/odzież: pasek – Zara :),Zara,78.83,2025-07-02 15:21,odziez_obuwie,7,train
+1497,opłata: internet (Play) małe.,Play,25.78,2024-10-31 23:45,uslugi_oplaty,9,train
+1027,kupiłem planszówka w Storytel 2 szt.,Storytel,42.51,2025-09-09 21:12,rozrywka,6,train
+1081,ubrania: skarpety (New Balance) 20l!,New Balance,386.06,2024-11-09 20:21,odziez_obuwie,7,test
+1216,podróż MPK Kraków – bilet miesięczny :),MPK Kraków,71.24,2025-07-30 21:12,transport_publiczny,8,train
+541,zatankowałem żarówki H7 na Orlen 1l :),Orlen,372.08,2025-08-23 23:36,pojazdy_paliwo,3,train
+1261,podróż skm – bilet semestralny 2 szt..,SKM,158.18,2024-11-23 02:51,transport_publiczny,8,train
+817,zamówiłem ładowarka w mi store :),Mi Store,1348.63,2025-01-11 17:04,elektronika,5,test
+1346,transport: przejazd – SKM!,SKM,291.8,2024-11-08 09:50,transport_publiczny,8,train
+1124,cropp – pasek :),Cropp,493.83,2025-06-28 23:21,odziez_obuwie,7,val
+205,kanapka sushi w Max Premium Burgers!,Max Premium Burgers,39.33,2025-03-11 22:25,jedzenie,1,train
+1395,usługa: telefon – Plus 20l :),Plus,393.51,2025-01-02 00:19,uslugi_oplaty,9,train
+375,Castorama – proszek do prania do domu 2 szt..,Castorama,62.19,2025-05-21 01:46,dom_chemia,2,train
+1398,Play – gaz.,Play,355.9,2025-08-11 07:13,uslugi_oplaty,9,train
+57,kupiłem cola w Lidl 20l :),Lidl,2.81,2025-03-02 01:30,napoje,0,train
+448,kupiłem proszek do prania w carrefour,Carrefour,11.6,2025-09-06 08:37,dom_chemia,2,train
+570,zatankowałem płyn chłodniczy na Inter Cars :),Inter Cars,388.51,2024-11-28 03:59,pojazdy_paliwo,3,train
+1067,deichmann – buty sportowe,Deichmann,56.61,2024-10-05 00:11,odziez_obuwie,7,train
+854,Allegro – etui do telefonu,Allegro,814.89,2024-10-24 23:44,elektronika,5,train
+610,kupiłem krem do twarzy w cefarm duże :),Cefarm,136.86,2025-05-17 10:17,zdrowie_uroda,4,train
+574,kupiłem myjnia automatyczna w moya (promocja)!,Moya,20.22,2024-11-23 19:10,pojazdy_paliwo,3,train
+59,wpadłem po herbata mrożona do Carrefour Express!,Carrefour Express,8.35,2025-05-17 00:56,napoje,0,train
+943,bilet/abonament: komiks (Multikino) 2 szt. :),Multikino,121.36,2025-03-06 14:32,rozrywka,6,test
+317,Carrefour – papier toaletowy do domu!,Carrefour,37.67,2025-08-07 06:56,dom_chemia,2,train
+912,empik – płyta CD :),Empik,82.42,2025-03-13 08:02,rozrywka,6,train
+1414,rachunek za przechowalnia paczek – T-Mobile :),T-Mobile,100.55,2025-02-21 04:35,uslugi_oplaty,9,test
+719,kupiłem odżywka w cefarm :),Cefarm,140.64,2025-08-07 12:26,zdrowie_uroda,4,train
+806,"Allegro – monitor 24"".",Allegro,680.76,2025-02-22 14:17,elektronika,5,train
+243,pizza hut – burger na wynos!,Pizza Hut,40.55,2025-02-26 20:56,jedzenie,1,train
+1378,rachunek za prąd – canal+.,Canal+,187.08,2024-10-13 14:35,uslugi_oplaty,9,val
+547,ładowanie auta samochodowy z Amic 1l!,Amic,156.27,2024-12-25 15:11,pojazdy_paliwo,3,test
+206,obiad: kanapka w McDonald's :),McDonald's,15.74,2025-01-13 10:07,jedzenie,1,train
+551,serwis/eksploatacja: żarówki H7 – moya 2 szt.,Moya,232.49,2024-12-16 07:41,pojazdy_paliwo,3,val
+903,subskrypcja steam: abonament!,Steam,72.09,2025-03-07 02:17,rozrywka,6,train
+147,Kaufland – cola x2!,Kaufland,13.78,2025-04-08 02:41,napoje,0,train
+624,kosmetyki: odżywka – Sephora!,Sephora,138.85,2025-04-24 04:51,zdrowie_uroda,4,test
+1351,usługa: internet – T-Mobile 2 szt.!,T-Mobile,278.98,2024-11-04 07:13,uslugi_oplaty,9,train
+183,Burger King – pierogi na wynos!,Burger King,35.53,2025-03-14 03:46,jedzenie,1,train
+1321,podróż Jakdojade – bilet jednorazowy 20l.,Jakdojade,31.85,2025-06-10 13:42,transport_publiczny,8,train
+1472,rachunek za prąd – Orange (promocja).,Orange,190.19,2024-11-08 13:02,uslugi_oplaty,9,train
+858,samsung brand store – klawiatura :),Samsung Brand Store,179.76,2025-05-13 19:55,elektronika,5,train
+528,norauto – olej silnikowy do auta,Norauto,213.24,2025-06-18 23:03,pojazdy_paliwo,3,train
+852,zamówiłem pendrive 64GB w Apple Store 1l :),Apple Store,1439.1,2025-04-18 13:29,elektronika,5,train
+1475,usługa: telefon – Veolia (promocja).,Veolia,154.45,2025-07-22 10:44,uslugi_oplaty,9,train
+721,apteka Ziko Apteka – witamina D!,Ziko Apteka,120.82,2025-06-23 08:45,zdrowie_uroda,4,val
+1222,przejazd ZTM Warszawa: bilet jednorazowy :),ZTM Warszawa,222.99,2025-02-22 04:39,transport_publiczny,8,train
+717,kosmetyki: witamina D – Super-Pharm!,Super-Pharm,164.87,2024-12-01 21:39,zdrowie_uroda,4,train
+473,serwis/eksploatacja: płyn chłodniczy – AutoZone PL.,AutoZone PL,379.43,2025-06-14 23:49,pojazdy_paliwo,3,train
+1066,kupiłem t-shirt w Cropp x2 :),Cropp,70.06,2025-04-26 08:28,odziez_obuwie,7,train
+1058,adidas – sukienka x2,Adidas,138.97,2025-09-28 05:15,odziez_obuwie,7,train
+1487,usługa: prąd – Canal+,Canal+,273.71,2025-08-31 12:26,uslugi_oplaty,9,train
+1121,kupiłem spodnie w 4F premium :),4F,387.59,2024-10-26 10:54,odziez_obuwie,7,train
+348,kupiłem papier toaletowy w carrefour,Carrefour,63.33,2025-05-13 12:36,dom_chemia,2,test
+1409,rachunek za gaz – inpost :),inPost,125.63,2025-01-09 00:30,uslugi_oplaty,9,train
+923,rozrywka: planszówka – storytel.,Storytel,196.47,2024-10-12 01:44,rozrywka,6,train
+875,kupiono klawiatura – Media Markt,Media Markt,641.76,2025-06-25 07:47,elektronika,5,train
+1134,ubrania: koszula (Deichmann) bez cukru :),Deichmann,447.37,2024-10-16 07:17,odziez_obuwie,7,train
+321,chemia domowa: tabletki do zmywarki – ikea x2!,IKEA,68.36,2025-07-15 21:07,dom_chemia,2,val
+54,Carrefour Market – kefir :),Carrefour Market,12.8,2024-12-26 23:30,napoje,0,test
+618,apteka Super-Pharm – płyn micelarny,Super-Pharm,70.57,2024-11-05 11:37,zdrowie_uroda,4,train
+609,Douglas: ibuprofen bez cukru.,Douglas,12.32,2025-04-26 17:30,zdrowie_uroda,4,train
+700,kupiłem maska do włosów w Ziko Apteka :),Ziko Apteka,73.03,2025-08-06 14:57,zdrowie_uroda,4,train
+1291,transport: bilet jednorazowy – PKP Intercity 20l.,PKP Intercity,12.34,2025-08-04 21:45,transport_publiczny,8,test
+364,carrefour – płyn do płukania do domu 1l :),Carrefour,50.62,2024-12-31 05:45,dom_chemia,2,train
+1054,zakup: pasek w H&M premium.,H&M,429.97,2025-03-01 09:10,odziez_obuwie,7,train
+1201,podróż koleje mazowieckie – bilet weekendowy 2 szt..,Koleje Mazowieckie,235.38,2024-11-26 14:20,transport_publiczny,8,val
+154,zamówiłem pizza przez auchan :),Auchan,35.25,2024-11-25 09:04,jedzenie,1,test
+1479,opłata: gaz (vectra) :),Vectra,399.66,2025-07-13 02:40,uslugi_oplaty,9,train
+1083,CCC – koszula.,CCC,539.54,2025-01-19 10:43,odziez_obuwie,7,train
+1260,flixbus – opłata za bagaż!,FlixBus,188.97,2025-01-07 23:19,transport_publiczny,8,train
+96,kupiłem sok pomarańczowy w carrefour drive :),Carrefour Drive,6.42,2025-01-17 05:35,napoje,0,train
+1209,transport: bilet miesięczny – ZTM Warszawa małe.,ZTM Warszawa,142.79,2025-05-05 19:26,transport_publiczny,8,train
+1285,mpk kraków – bilet dobowy,MPK Kraków,230.72,2025-09-28 07:47,transport_publiczny,8,train
+1198,ubrania: t-shirt (Answear) :),Answear,472.83,2025-09-04 10:52,odziez_obuwie,7,train
+752,akcesoria: klawiatura z Media Markt :),Media Markt,641.7,2025-09-15 08:17,elektronika,5,test
+991,rozrywka: abonament – Xbox.,Xbox,114.79,2024-11-26 10:30,rozrywka,6,train
+451,serwis/eksploatacja: żarówki H7 – bp.,BP,246.56,2025-05-12 00:03,pojazdy_paliwo,3,train
+359,ręczniki papierowe z hebe x2.,Hebe,22.43,2025-08-08 15:27,dom_chemia,2,train
+1318,Bolt – przejazd,Bolt,238.71,2024-12-15 06:08,transport_publiczny,8,train
+1079,obuwie/odzież: koszula – Zara!,Zara,60.52,2024-10-26 19:48,odziez_obuwie,7,train
+959,kupiłem ebook w Netflix,Netflix,136.44,2025-01-02 17:41,rozrywka,6,train
+722,apteka drogeria natura – witamina D.,Drogeria Natura,190.17,2025-04-08 03:17,zdrowie_uroda,4,train
+1377,opłata: hosting (Poczta Polska) :),Poczta Polska,328.92,2025-02-06 23:31,uslugi_oplaty,9,train
+779,akcesoria: etui do telefonu z Neonet 20l!,Neonet,840.18,2024-10-31 17:36,elektronika,5,val
+203,max premium burgers – burger na wynos bez cukru!,Max Premium Burgers,26.85,2025-05-09 12:03,jedzenie,1,val
+1041,Netflix – bilet na koncert x2,Netflix,124.86,2025-07-04 00:54,rozrywka,6,test
+372,kupiłem płyn do szyb w biedronka małe!,Biedronka,69.83,2024-11-16 09:34,dom_chemia,2,train
+751,akcesoria: pendrive 64GB z Allegro premium!,Allegro,617.71,2025-08-06 10:15,elektronika,5,train
+226,Pizza Hut – kanapka na wynos.,Pizza Hut,57.61,2025-05-01 19:41,jedzenie,1,train
+1159,zakup: pasek w Reserved!,Reserved,368.22,2025-08-02 22:21,odziez_obuwie,7,train
+1297,przejazd Polregio: opłata za bagaż,Polregio,51.72,2025-07-10 04:31,transport_publiczny,8,train
+748,kupiłem płyn micelarny w Rossmann!,Rossmann,118.75,2025-06-15 16:35,zdrowie_uroda,4,train
+1311,polregio – opłata za bagaż premium.,Polregio,61.69,2024-11-22 14:32,transport_publiczny,8,train
+450,płyn do naczyń z Auchan,Auchan,54.38,2024-12-08 12:43,dom_chemia,2,train
+1257,przejazd PKP Intercity: przejazd premium :),PKP Intercity,261.81,2025-05-18 16:14,transport_publiczny,8,train
+357,chemia domowa: płyn do naczyń – Drogeria Natura,Drogeria Natura,17.65,2025-04-23 19:13,dom_chemia,2,train
+268,kanapka sałatka w lidl x2,Lidl,21.93,2025-03-22 15:37,jedzenie,1,train
+1140,zakup: czapka w Zara bez cukru,Zara,101.52,2025-03-07 06:45,odziez_obuwie,7,train
+1149,kupiłem bluza w cropp!,Cropp,489.85,2024-11-11 02:00,odziez_obuwie,7,train
+77,kaufland – sok pomarańczowy.,Kaufland,2.59,2025-09-05 21:09,napoje,0,train
+227,Żabka – kanapka na wynos,Żabka,42.72,2025-02-07 05:17,jedzenie,1,train
+228,Lidl – zupa na wynos.,Lidl,27.11,2025-06-12 07:19,jedzenie,1,train
+962,kupiłem abonament w Cinema City,Cinema City,118.84,2025-07-30 04:03,rozrywka,6,val
+42,kupiłem energetyk w Kaufland bez cukru :),Kaufland,10.83,2025-01-02 04:26,napoje,0,train
+1470,opłata: kurier (orange),Orange,104.28,2024-11-22 02:59,uslugi_oplaty,9,train
+1191,ubrania: pasek (CCC) :),CCC,432.18,2025-03-29 21:09,odziez_obuwie,7,train
+1146,4F – bluza!,4F,180.57,2024-12-04 11:24,odziez_obuwie,7,train
+625,Ziko Apteka: żel pod prysznic :),Ziko Apteka,170.75,2025-05-06 13:04,zdrowie_uroda,4,train
+895,sprzęt: kabel USB-C (Samsung Brand Store)!,Samsung Brand Store,1300.22,2025-06-09 06:41,elektronika,5,train
+223,kanapka pizza w Carrefour x2.,Carrefour,16.45,2025-02-10 18:11,jedzenie,1,train
+736,kosmetyki: żel pod prysznic – DOZ.pl :),DOZ.pl,14.91,2025-07-04 20:45,zdrowie_uroda,4,train
+1496,opłata: kurier (PGNiG) bez cukru.,PGNiG,392.99,2025-09-20 23:07,uslugi_oplaty,9,train
+1336,bilet: bilet semestralny (Uber),Uber,241.7,2025-04-17 09:12,transport_publiczny,8,train
+990,bilet/abonament: komiks (Cinema City) x2!,Cinema City,110.03,2025-04-29 19:35,rozrywka,6,train
+1239,transport: bilet miesięczny – Uber x2.,Uber,127.62,2025-02-17 04:12,transport_publiczny,8,train
+292,zamówiłem wrap przez Żabka 1l.,Żabka,14.08,2025-03-25 16:18,jedzenie,1,train
+502,kupiłem myjnia automatyczna w Inter Cars 1l :),Inter Cars,236.59,2025-04-20 02:48,pojazdy_paliwo,3,train
+687,apteka Cefarm – płyn micelarny!,Cefarm,152.61,2025-06-10 04:05,zdrowie_uroda,4,train
+366,chemia domowa: papier toaletowy – Hebe 1l!,Hebe,46.84,2025-08-22 22:33,dom_chemia,2,train
+1441,T-Mobile – telewizja 2 szt.,T-Mobile,288.31,2025-01-25 00:42,uslugi_oplaty,9,train
+114,Carrefour Drive – woda gazowana x2 :),Carrefour Drive,14.52,2025-07-23 06:32,napoje,0,train
+1268,podróż SKM – bilet weekendowy.,SKM,290.1,2024-11-21 16:29,transport_publiczny,8,train
+784,akcesoria: słuchawki z apple store,Apple Store,600.34,2024-12-05 10:34,elektronika,5,train
+888,zamówiłem klawiatura w Media Markt!,Media Markt,602.91,2025-04-30 00:31,elektronika,5,train
+358,proszek do prania z leroy merlin!,Leroy Merlin,28.2,2025-04-23 08:47,dom_chemia,2,train
+249,kolacja sałatka kupiona w Pizza Hut!,Pizza Hut,28.62,2025-06-02 21:07,jedzenie,1,train
+839,apple store – etui do telefonu!,Apple Store,1444.13,2025-05-16 08:12,elektronika,5,train
+442,Drogeria Natura – tabletki do zmywarki do domu bez cukru :),Drogeria Natura,11.88,2025-06-12 07:45,dom_chemia,2,train
+1090,ubrania: bluza (Deichmann) :),Deichmann,408.88,2025-10-01 01:25,odziez_obuwie,7,train
+9,zakup tonik w Lewiatan,Lewiatan,4.98,2025-09-17 04:02,napoje,0,train
+1415,abonament T-Mobile: przechowalnia paczek duże.,T-Mobile,380.3,2025-09-13 01:34,uslugi_oplaty,9,train
+1371,rachunek za przechowalnia paczek – PGNiG,PGNiG,64.78,2025-08-29 15:42,uslugi_oplaty,9,train
+197,kolacja pierogi kupiona w Burger King premium!,Burger King,24.25,2025-04-22 14:32,jedzenie,1,train
+1360,opłata: przechowalnia paczek (veolia) 1l!,Veolia,129.81,2025-04-30 03:38,uslugi_oplaty,9,train
+454,Inter Cars – adBlue do auta.,Inter Cars,92.58,2024-11-06 22:18,pojazdy_paliwo,3,train
+1430,abonament T-Mobile: gaz.,T-Mobile,305.14,2025-01-01 09:02,uslugi_oplaty,9,train
+1131,kupiłem skarpety w CCC :),CCC,318.39,2025-08-08 17:24,odziez_obuwie,7,val
+563,zatankowałem płyn chłodniczy na Norauto :),Norauto,237.37,2024-10-28 22:25,pojazdy_paliwo,3,train
+1109,ubrania: czapka (New Balance) duże :),New Balance,477.67,2025-04-03 07:23,odziez_obuwie,7,train
+735,suplement: pasta do zębów (rossmann) bez cukru,Rossmann,190.9,2025-09-17 00:31,zdrowie_uroda,4,train
+182,zamówiłem pierogi przez max premium burgers duże.,Max Premium Burgers,27.91,2024-12-17 12:49,jedzenie,1,train
+283,kanapka zupa w Auchan duże :),Auchan,32.08,2024-10-20 19:43,jedzenie,1,train
+833,"Neonet – monitor 24"" premium :)",Neonet,87.25,2025-04-30 05:14,elektronika,5,train
+1020,Empik Go – abonament!,Empik Go,46.66,2025-02-17 11:23,rozrywka,6,train
+639,kupiłem pasta do zębów w Cefarm.,Cefarm,196.94,2025-07-20 18:28,zdrowie_uroda,4,train
+1340,transport: opłata za bagaż – PKP Intercity (promocja).,PKP Intercity,125.63,2025-04-13 09:29,transport_publiczny,8,train
+499,serwis/eksploatacja: myjnia automatyczna – bp,BP,340.72,2025-03-26 19:07,pojazdy_paliwo,3,train
+930,rozrywka: ebook – Empik Go!,Empik Go,94.05,2025-09-30 11:32,rozrywka,6,train
+1367,upc – telefon 20l :),UPC,381.3,2025-09-09 17:03,uslugi_oplaty,9,train
+1029,multikino – planszówka premium.,Multikino,71.67,2024-10-06 21:11,rozrywka,6,train
+873,x-kom – kabel USB-C.,x-kom,477.11,2024-12-30 10:18,elektronika,5,train
+58,kupiłem kefir w Freshmarket :),Freshmarket,8.2,2025-04-06 04:39,napoje,0,test
+1392,rachunek za prąd – HBO Max (promocja),HBO Max,204.05,2025-04-30 01:47,uslugi_oplaty,9,val
+1059,nike – kurtka premium,Nike,344.79,2025-01-29 13:24,odziez_obuwie,7,train
+344,worki na śmieci z Castorama :),Castorama,17.06,2025-06-16 09:10,dom_chemia,2,train
+973,empik go – gra wideo!,Empik Go,189.56,2025-08-03 21:46,rozrywka,6,train
+996,kupiłem ebook w Storytel 2 szt. :),Storytel,156.41,2025-08-17 18:22,rozrywka,6,train
+1467,opłata: telefon (T-Mobile)!,T-Mobile,219.41,2025-07-09 15:11,uslugi_oplaty,9,train
+849,x-kom – kabel USB-C.,x-kom,1261.64,2025-03-23 02:34,elektronika,5,train
+66,Netto – woda mineralna :),Netto,7.16,2025-06-24 11:50,napoje,0,val
+1452,abonament hbo max: prąd,HBO Max,252.61,2025-01-01 10:36,uslugi_oplaty,9,train
+1356,usługa: hosting – PGNiG małe.,PGNiG,202.12,2025-07-05 03:55,uslugi_oplaty,9,train
+1248,transport: bilet jednorazowy – SKM!,SKM,87.08,2025-09-21 06:47,transport_publiczny,8,train
+1139,zakup: sukienka w eobuwie.pl.,eobuwie.pl,283.37,2025-04-06 04:42,odziez_obuwie,7,train
+731,suplement: maska do włosów (ziko apteka) :),Ziko Apteka,76.37,2024-10-26 19:02,zdrowie_uroda,4,train
+677,hebe: plasterki (promocja)!,Hebe,119.0,2024-12-24 07:22,zdrowie_uroda,4,train
+1310,przejazd FlixBus: przejazd,FlixBus,236.29,2025-02-27 20:39,transport_publiczny,8,train
+713,drogeria natura: witamina D,Drogeria Natura,106.66,2024-11-16 08:39,zdrowie_uroda,4,train
+1135,kupiłem spodnie w zara!,Zara,577.91,2024-10-26 23:00,odziez_obuwie,7,val
+63,kupiłem woda gazowana w Biedronka duże!,Biedronka,10.45,2024-11-04 12:39,napoje,0,train
+93,wpadłem po woda mineralna do Biedronka.,Biedronka,9.16,2024-12-25 01:22,napoje,0,train
+404,Leroy Merlin – płyn do naczyń do domu :),Leroy Merlin,13.91,2025-05-26 22:43,dom_chemia,2,train
+1343,transport: bilet dobowy – ztm poznań duże.,ZTM Poznań,215.0,2025-04-28 16:17,transport_publiczny,8,train
+1120,ubrania: spodnie (Deichmann) :),Deichmann,172.9,2025-07-08 09:50,odziez_obuwie,7,train
+199,obiad: zestaw obiadowy w carrefour małe :),Carrefour,20.91,2025-07-14 03:28,jedzenie,1,train
+224,zamówiłem pizza przez Papa John's!,Papa John's,17.13,2024-11-10 01:35,jedzenie,1,train
+244,kolacja sushi kupiona w McDonald's małe :),McDonald's,15.76,2025-03-25 08:39,jedzenie,1,train
+56,zakup energetyk w żabka nano bez cukru,Żabka Nano,3.8,2025-06-07 01:43,napoje,0,train
+979,rozrywka: planszówka – Steam,Steam,153.17,2025-06-18 16:30,rozrywka,6,train
+440,kupiłem żel do WC w auchan,Auchan,55.51,2024-11-16 18:34,dom_chemia,2,train
+1259,podróż MPK Kraków – bilet jednorazowy,MPK Kraków,51.14,2025-08-02 09:15,transport_publiczny,8,train
+548,myjnia automatyczna samochodowy z Amic.,Amic,242.35,2025-01-11 09:31,pojazdy_paliwo,3,train
+1292,podróż bolt – bilet dobowy.,Bolt,170.44,2024-10-30 19:30,transport_publiczny,8,val
+863,zamówiłem kabel USB-C w mi store :),Mi Store,484.62,2025-03-17 08:06,elektronika,5,train
+542,kupiłem paliwo Pb95 w Orlen Paczka :),Orlen Paczka,330.59,2024-10-06 12:35,pojazdy_paliwo,3,train
+216,Lidl – burger na wynos.,Lidl,10.19,2025-08-24 02:28,jedzenie,1,train
+592,zatankowałem płyn do spryskiwaczy na AutoZone PL!,AutoZone PL,386.85,2024-12-11 02:28,pojazdy_paliwo,3,train
+1062,Answear – buty sportowe,Answear,184.72,2025-07-17 16:58,odziez_obuwie,7,train
+142,kupiłem kefir w carrefour express 1l!,Carrefour Express,11.93,2025-05-08 04:20,napoje,0,train
+299,Sphinx – zestaw obiadowy na wynos 2 szt..,Sphinx,52.83,2025-08-19 23:32,jedzenie,1,train
+453,Orlen Paczka – żarówki H7 do auta,Orlen Paczka,26.29,2024-12-13 19:02,pojazdy_paliwo,3,train
+1449,T-Mobile – prąd,T-Mobile,137.48,2025-04-30 13:36,uslugi_oplaty,9,val
+1169,zakup: koszula w House!,House,423.19,2024-12-05 20:05,odziez_obuwie,7,train
+362,zakup ręczniki papierowe (sklep: Rossmann) (promocja) :),Rossmann,16.3,2025-08-25 20:30,dom_chemia,2,train
+407,zakup płyn do szyb (sklep: IKEA) :),IKEA,64.26,2024-10-15 23:06,dom_chemia,2,train
+601,kosmetyki: pasta do zębów – Drogeria Natura :),Drogeria Natura,37.83,2025-02-09 20:30,zdrowie_uroda,4,train
+899,sprzęt: ładowarka (Allegro).,Allegro,499.23,2025-09-21 19:37,elektronika,5,train
+476,serwis/eksploatacja: olej silnikowy – Orlen :),Orlen,332.34,2024-11-27 11:16,pojazdy_paliwo,3,train
+658,apteka Drogeria Natura – pasta do zębów!,Drogeria Natura,34.87,2025-06-27 13:41,zdrowie_uroda,4,val
+1278,podróż ZTM Warszawa – opłata za bagaż :),ZTM Warszawa,54.61,2024-11-05 20:36,transport_publiczny,8,train
+64,zakup cola w Żabka!,Żabka,3.64,2024-10-26 10:51,napoje,0,train
+1273,podróż ZTM Poznań – opłata za bagaż.,ZTM Poznań,206.55,2024-12-22 00:46,transport_publiczny,8,train
+1272,transport: bilet miesięczny – Koleje Mazowieckie premium!,Koleje Mazowieckie,286.74,2024-11-13 05:42,transport_publiczny,8,train
+827,sprzęt: mysz bezprzewodowa (Samsung Brand Store) duże!,Samsung Brand Store,1236.92,2025-04-02 00:21,elektronika,5,train
+810,kupiono klawiatura – komputronik 2 szt..,Komputronik,1020.24,2025-07-05 22:25,elektronika,5,train
+1184,eobuwie.pl – koszula!,eobuwie.pl,173.25,2025-09-12 11:25,odziez_obuwie,7,train
+1432,usługa: telewizja – pge.,PGE,249.23,2025-08-22 04:13,uslugi_oplaty,9,train
+276,obiad: sushi w Carrefour.,Carrefour,46.21,2024-11-12 22:51,jedzenie,1,val
+236,Subway – burger na wynos :),Subway,27.53,2024-10-18 16:32,jedzenie,1,train
+1163,ubrania: pasek (4f) premium :),4F,229.89,2025-05-16 02:03,odziez_obuwie,7,train
+1044,subskrypcja Spotify: gra wideo :),Spotify,164.78,2025-08-06 20:00,rozrywka,6,train
+832,Allegro – słuchawki bez cukru!,Allegro,189.85,2025-04-30 03:08,elektronika,5,train
+680,suplement: pasta do zębów (apteka gemini) :),Apteka Gemini,163.47,2024-10-12 10:59,zdrowie_uroda,4,train
+201,kanapka burger w KFC premium.,KFC,10.53,2025-05-11 22:49,jedzenie,1,train
+1435,abonament Poczta Polska: kurier :),Poczta Polska,82.56,2025-01-10 20:02,uslugi_oplaty,9,train
+994,Storytel – audiobook.,Storytel,144.43,2025-05-28 16:49,rozrywka,6,train
+495,zatankowałem olej silnikowy na Orlen Paczka.,Orlen Paczka,211.44,2025-09-28 15:34,pojazdy_paliwo,3,train
+332,rossmann – worki na śmieci do domu.,Rossmann,6.09,2024-11-01 01:33,dom_chemia,2,train
+94,butelka napój izotoniczny z Carrefour!,Carrefour,8.48,2025-05-06 21:42,napoje,0,train
+522,ładowanie auta samochodowy z orlen paczka 1l.,Orlen Paczka,121.02,2025-01-04 06:01,pojazdy_paliwo,3,train
+1290,bilet: bilet weekendowy (SKM).,SKM,64.61,2024-10-09 21:52,transport_publiczny,8,val
+800,Media Markt – klawiatura!,Media Markt,1290.63,2025-06-17 22:46,elektronika,5,train
+106,zakup kefir w Carrefour Express!,Carrefour Express,7.99,2025-05-26 00:11,napoje,0,train
+1394,Play – kurier!,Play,71.69,2025-09-26 02:30,uslugi_oplaty,9,train
+327,kupiłem proszek do prania w Castorama!,Castorama,8.94,2025-03-31 01:29,dom_chemia,2,train
+605,Drogeria Natura: witamina D!,Drogeria Natura,79.34,2025-05-02 07:54,zdrowie_uroda,4,train
+385,płyn do naczyń z Leroy Merlin,Leroy Merlin,20.32,2024-11-26 04:42,dom_chemia,2,val
+527,zatankowałem płyn do spryskiwaczy na Norauto małe,Norauto,57.57,2025-05-29 01:38,pojazdy_paliwo,3,train
+61,wpadłem po herbata mrożona do Żabka małe!,Żabka,13.27,2025-07-02 13:11,napoje,0,train
+583,zatankowałem adBlue na Lotos!,Lotos,186.94,2024-10-04 07:31,pojazdy_paliwo,3,val
+497,serwis/eksploatacja: olej silnikowy – amic!,Amic,204.61,2025-06-23 06:40,pojazdy_paliwo,3,train
+643,apteka drogeria natura – płyn micelarny.,Drogeria Natura,191.59,2025-02-23 18:29,zdrowie_uroda,4,train
+1160,CCC – kurtka :),CCC,243.57,2025-08-02 05:02,odziez_obuwie,7,train
+105,zakup herbata mrożona w kaufland!,Kaufland,4.21,2025-08-23 18:32,napoje,0,train
+165,kanapka sushi w Sphinx,Sphinx,22.82,2025-07-13 05:59,jedzenie,1,train
+284,Auchan – pizza na wynos.,Auchan,29.63,2025-08-21 10:34,jedzenie,1,val
+278,kanapka pizza w auchan!,Auchan,30.8,2025-05-06 16:23,jedzenie,1,train
+1155,ubrania: koszula (nike)!,Nike,250.72,2025-09-29 23:36,odziez_obuwie,7,val
+1161,kupiłem buty sportowe w 4F :),4F,517.7,2024-11-22 11:00,odziez_obuwie,7,train
+483,wycieraczki samochodowy z Lotos :),Lotos,79.7,2024-12-20 20:57,pojazdy_paliwo,3,train
+726,kupiłem płyn micelarny w DOZ.pl.,DOZ.pl,114.97,2025-09-13 12:07,zdrowie_uroda,4,val
+1165,ubrania: koszula (reserved) :),Reserved,39.94,2025-04-05 09:58,odziez_obuwie,7,train
+847,kupiono pendrive 64GB – x-kom bez cukru!,x-kom,1177.58,2025-07-23 02:53,elektronika,5,train
+455,zatankowałem płyn do spryskiwaczy na Shell x2!,Shell,271.68,2024-12-17 12:33,pojazdy_paliwo,3,train
+1445,opłata: prąd (hbo max),HBO Max,139.4,2025-08-16 01:51,uslugi_oplaty,9,train
+72,Auchan – kefir!,Auchan,3.11,2025-03-08 22:52,napoje,0,train
+870,Samsung Brand Store – karta pamięci 128GB :),Samsung Brand Store,1321.71,2024-11-20 11:06,elektronika,5,val
+1164,obuwie/odzież: spodnie – eobuwie.pl,eobuwie.pl,180.8,2025-08-02 20:03,odziez_obuwie,7,train
+394,papier toaletowy z Castorama,Castorama,36.22,2025-06-25 22:20,dom_chemia,2,train
+1017,kupiłem ebook w Spotify,Spotify,91.87,2025-05-26 23:04,rozrywka,6,train
+338,zakup żel do WC (sklep: Biedronka),Biedronka,16.09,2024-10-17 04:35,dom_chemia,2,train
+1348,FlixBus – bilet semestralny 1l.,FlixBus,64.31,2025-07-19 05:49,transport_publiczny,8,train
+1305,flixbus – bilet dobowy.,FlixBus,117.07,2025-07-03 01:18,transport_publiczny,8,train
+728,kosmetyki: odżywka – hebe 20l.,Hebe,42.43,2024-10-22 22:44,zdrowie_uroda,4,train
+1368,opłata: abonament (canal+) :),Canal+,33.13,2025-09-04 18:06,uslugi_oplaty,9,train
+920,kupiłem bilet na koncert w Cinema City 1l :),Cinema City,188.4,2025-08-03 07:14,rozrywka,6,train
+883,zamówiłem słuchawki w RTV Euro AGD 1l!,RTV Euro AGD,805.84,2024-10-13 03:07,elektronika,5,train
+347,płyn do naczyń z IKEA :),IKEA,28.02,2024-12-17 22:07,dom_chemia,2,train
+1282,podróż SKM – bilet jednorazowy,SKM,22.29,2025-01-20 09:41,transport_publiczny,8,train
+172,kanapka sałatka w Burger King bez cukru,Burger King,28.3,2025-02-05 12:47,jedzenie,1,train
+933,kupiłem ebook w helios!,Helios,61.65,2025-01-30 12:04,rozrywka,6,train
+931,bilet/abonament: abonament (xbox)!,Xbox,33.86,2025-07-06 19:52,rozrywka,6,train
+816,akcesoria: powerbank z Apple Store duże :),Apple Store,550.56,2024-10-28 07:18,elektronika,5,train
+1247,przejazd ZTM Poznań: bilet miesięczny!,ZTM Poznań,282.18,2025-09-15 13:39,transport_publiczny,8,train
+1299,bilet: opłata za bagaż (PKP Intercity)!,PKP Intercity,139.79,2024-10-31 10:15,transport_publiczny,8,train
+972,Multikino – ebook,Multikino,138.88,2025-07-20 02:00,rozrywka,6,train
+1174,obuwie/odzież: bluza – CCC 1l!,CCC,268.93,2025-01-06 08:22,odziez_obuwie,7,test
+161,obiad: pizza w lidl!,Lidl,45.5,2025-09-11 01:04,jedzenie,1,train
+117,Netto – tonik x2 :),Netto,13.82,2025-05-01 18:01,napoje,0,train
+1277,przejazd ZTM Warszawa: przejazd.,ZTM Warszawa,84.43,2025-09-03 19:35,transport_publiczny,8,train
+1263,bilet: bilet miesięczny (jakdojade) :),Jakdojade,5.92,2025-03-04 09:18,transport_publiczny,8,val
+496,kupiłem olej silnikowy w moya.,Moya,39.65,2025-07-03 23:07,pojazdy_paliwo,3,val
+139,zakup kawa mrożona w Stokrotka,Stokrotka,13.48,2025-07-16 08:39,napoje,0,train
+1233,Bolt – opłata za bagaż :),Bolt,32.83,2024-10-06 22:07,transport_publiczny,8,train
+323,zakup płyn do naczyń (sklep: Pepco)!,Pepco,13.64,2024-10-06 09:43,dom_chemia,2,val
+1393,abonament Vectra: woda.,Vectra,21.11,2025-02-05 12:40,uslugi_oplaty,9,train
+766,kupiono mysz bezprzewodowa – Mi Store.,Mi Store,685.46,2025-07-27 06:16,elektronika,5,train
+324,płyn do płukania z Rossmann.,Rossmann,16.69,2025-07-30 14:38,dom_chemia,2,train
+1484,Play – abonament :),Play,29.85,2025-06-14 03:52,uslugi_oplaty,9,val
+265,kolacja sushi kupiona w Auchan x2.,Auchan,10.79,2025-02-22 06:34,jedzenie,1,train
+871,"kupiono monitor 24"" – Media Markt x2",Media Markt,898.84,2025-08-29 19:37,elektronika,5,val
+176,McDonald's – sushi na wynos :),McDonald's,21.17,2024-11-06 08:09,jedzenie,1,train
+251,KFC – pierogi na wynos :),KFC,10.38,2025-06-11 15:18,jedzenie,1,train
+355,zakup ręczniki papierowe (sklep: Hebe) :),Hebe,56.68,2025-01-26 18:07,dom_chemia,2,train
+47,zakup tonik w auchan :),Auchan,10.81,2025-07-05 18:51,napoje,0,train
+173,Lidl – sushi na wynos,Lidl,25.93,2024-10-31 18:21,jedzenie,1,val
+829,kupiono ładowarka – Mi Store.,Mi Store,882.69,2024-11-12 00:59,elektronika,5,train
+987,bilet/abonament: audiobook (Cinema City)!,Cinema City,89.74,2025-07-17 03:37,rozrywka,6,train
+877,akcesoria: karta pamięci 128GB z Morele.net 20l,Morele.net,751.46,2025-10-01 18:13,elektronika,5,train
+780,zamówiłem kabel USB-C w apple store :),Apple Store,401.43,2024-10-07 00:00,elektronika,5,train
+1025,steam – planszówka :),Steam,116.87,2025-03-18 01:49,rozrywka,6,val
+634,suplement: płyn micelarny (DOZ.pl) duże,DOZ.pl,98.02,2025-01-13 22:51,zdrowie_uroda,4,train
+683,Hebe: plasterki,Hebe,173.19,2025-08-28 01:30,zdrowie_uroda,4,train
+818,"zamówiłem monitor 24"" w Media Markt",Media Markt,140.9,2025-04-25 01:38,elektronika,5,train
+980,rozrywka: gra wideo – Cinema City 20l.,Cinema City,33.38,2025-07-29 20:14,rozrywka,6,train
+1092,kupiłem skarpety w Nike,Nike,483.78,2024-12-12 01:19,odziez_obuwie,7,train
+302,zakup papier toaletowy (sklep: Auchan),Auchan,14.68,2025-03-07 13:10,dom_chemia,2,train
+353,kupiłem płyn do szyb w Castorama duże,Castorama,7.4,2024-12-06 15:29,dom_chemia,2,train
+807,sprzęt: klawiatura (Neonet) 1l.,Neonet,1383.78,2024-11-01 00:19,elektronika,5,train
+1344,przejazd Uber: przejazd.,Uber,48.87,2024-10-13 10:18,transport_publiczny,8,train
+1423,usługa: internet – PGE :),PGE,270.94,2025-09-20 07:51,uslugi_oplaty,9,train
+762,"akcesoria: monitor 24"" z x-kom :)",x-kom,1187.14,2025-05-16 11:35,elektronika,5,train
+550,serwis/eksploatacja: adBlue – Inter Cars,Inter Cars,24.72,2025-04-04 10:19,pojazdy_paliwo,3,train
+706,apteka douglas – maska do włosów bez cukru.,Douglas,20.69,2024-12-05 02:22,zdrowie_uroda,4,train
+897,zamówiłem powerbank w RTV Euro AGD :),RTV Euro AGD,326.23,2025-02-14 21:26,elektronika,5,val
+438,chemia domowa: ręczniki papierowe – Leroy Merlin!,Leroy Merlin,24.83,2025-07-04 17:23,dom_chemia,2,train
+158,Auchan – burger na wynos,Auchan,41.59,2025-02-28 22:04,jedzenie,1,train
+868,zamówiłem słuchawki w morele.net,Morele.net,462.68,2024-11-17 01:23,elektronika,5,train
+627,kosmetyki: maska do włosów – Hebe :),Hebe,81.26,2024-12-28 07:45,zdrowie_uroda,4,train
+275,Żabka – burger na wynos!,Żabka,23.62,2024-11-28 16:15,jedzenie,1,train
+603,kupiłem witamina D w Sephora duże,Sephora,194.17,2025-05-13 14:06,zdrowie_uroda,4,train
+1421,PGE – kurier,PGE,234.49,2025-08-04 07:04,uslugi_oplaty,9,train
+175,obiad: pierogi w Papa John's 20l,Papa John's,23.26,2025-09-11 07:31,jedzenie,1,train
+470,zatankowałem płyn do spryskiwaczy na Shell,Shell,267.83,2025-03-05 03:41,pojazdy_paliwo,3,train
+414,kupiłem żel do WC w Castorama,Castorama,61.2,2025-07-28 22:29,dom_chemia,2,train
+1416,usługa: telefon – UPC 20l.,UPC,97.61,2025-08-12 11:41,uslugi_oplaty,9,train
+1317,transport: bilet semestralny – MPK Kraków 2 szt. :),MPK Kraków,122.02,2025-06-30 15:11,transport_publiczny,8,train
+144,butelka woda mineralna z carrefour express.,Carrefour Express,9.48,2024-12-14 01:42,napoje,0,train
+581,wycieraczki samochodowy z Circle K 2 szt. :),Circle K,74.93,2025-05-05 18:29,pojazdy_paliwo,3,train
+1244,bilet: bilet weekendowy (ZTM Poznań) premium.,ZTM Poznań,41.38,2024-12-31 13:41,transport_publiczny,8,test
+886,zamówiłem słuchawki w Samsung Brand Store.,Samsung Brand Store,755.4,2025-02-08 09:07,elektronika,5,train
+21,zakup woda mineralna w lewiatan duże,Lewiatan,8.68,2025-05-13 16:56,napoje,0,train
+589,zatankowałem olej silnikowy na Norauto :),Norauto,182.33,2024-11-29 19:27,pojazdy_paliwo,3,train
+885,akcesoria: kabel USB-C z Komputronik :),Komputronik,325.72,2025-08-22 22:37,elektronika,5,train
+531,AutoZone PL – olej silnikowy do auta :),AutoZone PL,278.48,2025-07-16 02:38,pojazdy_paliwo,3,train
+1427,rachunek za telefon – Poczta Polska!,Poczta Polska,133.45,2025-04-30 10:29,uslugi_oplaty,9,test
+1152,zakup: pasek w new balance :),New Balance,71.18,2025-01-06 23:43,odziez_obuwie,7,train
+1429,rachunek za abonament – Canal+.,Canal+,304.36,2025-07-09 04:26,uslugi_oplaty,9,train
+521,serwis/eksploatacja: paliwo Pb95 – Circle K :),Circle K,163.95,2025-07-11 15:40,pojazdy_paliwo,3,train
+1182,obuwie/odzież: sukienka – reserved!,Reserved,134.48,2025-04-17 16:29,odziez_obuwie,7,train
+1330,podróż polregio – bilet semestralny!,Polregio,277.4,2025-07-05 02:09,transport_publiczny,8,train
+1359,Play – prąd,Play,370.87,2025-02-19 03:47,uslugi_oplaty,9,train
+1125,zakup: kurtka w Zara.,Zara,459.89,2025-04-26 15:58,odziez_obuwie,7,train
+674,apteka Drogeria Natura – szampon małe!,Drogeria Natura,80.1,2025-06-13 11:57,zdrowie_uroda,4,val
+672,kupiłem odżywka w Drogeria Natura 20l,Drogeria Natura,28.05,2025-09-06 21:16,zdrowie_uroda,4,train
+1373,opłata: telewizja (Vectra).,Vectra,245.41,2025-09-22 10:20,uslugi_oplaty,9,train
+1230,podróż PKP Intercity – bilet weekendowy :),PKP Intercity,90.6,2025-08-07 15:42,transport_publiczny,8,train
+1014,bilet/abonament: ebook (Netflix),Netflix,174.23,2025-03-23 00:54,rozrywka,6,train
+1370,opłata: kurier (Canal+)!,Canal+,229.12,2025-02-21 07:07,uslugi_oplaty,9,train
+267,kolacja pierogi kupiona w pyszne.pl :),Pyszne.pl,30.46,2024-10-19 19:45,jedzenie,1,test
+1327,podróż FlixBus – bilet dobowy premium,FlixBus,31.8,2025-06-14 08:20,transport_publiczny,8,train
+586,serwis/eksploatacja: żarówki H7 – Shell!,Shell,348.84,2025-07-03 16:24,pojazdy_paliwo,3,val
+1150,ubrania: spodnie (H&M)!,H&M,344.89,2024-10-21 03:36,odziez_obuwie,7,val
+1118,ccc – t-shirt :),CCC,147.41,2025-08-19 07:41,odziez_obuwie,7,val
+926,kupiłem abonament w empik!,Empik,127.76,2025-09-03 10:04,rozrywka,6,train
+599,Orlen Paczka – olej silnikowy do auta.,Orlen Paczka,318.18,2025-04-29 04:55,pojazdy_paliwo,3,train
+676,cefarm: krem do twarzy premium,Cefarm,61.88,2025-08-07 23:58,zdrowie_uroda,4,train
+209,kanapka kanapka w Żabka Cafe!,Żabka Cafe,45.51,2024-12-08 23:17,jedzenie,1,train
+620,suplement: szampon (Drogeria Natura).,Drogeria Natura,112.55,2025-06-05 08:45,zdrowie_uroda,4,train
+1231,podróż MPK Kraków – bilet semestralny (promocja).,MPK Kraków,220.3,2025-08-05 02:36,transport_publiczny,8,train
+1218,bilet: bilet weekendowy (Polregio)!,Polregio,270.26,2025-02-13 14:17,transport_publiczny,8,val
+546,adBlue samochodowy z Shell :),Shell,374.07,2025-04-24 21:07,pojazdy_paliwo,3,train
+315,ręczniki papierowe z Carrefour 2 szt.,Carrefour,21.88,2024-11-29 18:41,dom_chemia,2,val
+246,obiad: zupa w Auchan duże,Auchan,55.96,2025-03-28 11:53,jedzenie,1,train
+537,serwis/eksploatacja: paliwo Pb95 – Norauto.,Norauto,312.65,2025-06-03 03:41,pojazdy_paliwo,3,train
+532,zatankowałem olej silnikowy na BP.,BP,373.03,2024-11-17 13:24,pojazdy_paliwo,3,test
+461,Moya – paliwo ON do auta,Moya,326.93,2024-12-11 01:38,pojazdy_paliwo,3,train
+797,zamówiłem klawiatura w x-kom.,x-kom,1309.35,2025-08-10 00:53,elektronika,5,test
+1280,polregio – opłata za bagaż,Polregio,96.33,2024-12-29 05:33,transport_publiczny,8,val
+198,obiad: burger w Biedronka,Biedronka,24.59,2025-02-07 11:10,jedzenie,1,train
+1355,rachunek za abonament – PGNiG,PGNiG,290.79,2025-02-18 18:15,uslugi_oplaty,9,val
+1185,kupiłem czapka w 4F.,4F,472.2,2025-06-09 13:28,odziez_obuwie,7,train
+1347,transport: bilet miesięczny – SKM :),SKM,195.57,2025-01-07 23:16,transport_publiczny,8,train
+824,kupiono etui do telefonu – media markt.,Media Markt,1093.87,2025-01-18 10:41,elektronika,5,train
+838,rtv euro agd – etui do telefonu,RTV Euro AGD,1436.58,2025-01-09 07:39,elektronika,5,train
+1424,rachunek za internet – play,Play,294.33,2025-05-27 02:35,uslugi_oplaty,9,val
+889,zamówiłem karta pamięci 128GB w Allegro,Allegro,214.48,2025-08-21 04:59,elektronika,5,train
+269,kolacja pizza kupiona w Subway.,Subway,31.13,2025-05-18 11:19,jedzenie,1,train
+1052,kupiłem buty sportowe w H&M bez cukru.,H&M,290.06,2025-04-13 23:37,odziez_obuwie,7,train
+1204,przejazd Uber: bilet weekendowy.,Uber,230.5,2025-05-15 05:32,transport_publiczny,8,train
+572,płyn do spryskiwaczy samochodowy z Inter Cars!,Inter Cars,265.93,2024-12-18 09:07,pojazdy_paliwo,3,train
+253,obiad: wrap w Lidl.,Lidl,21.38,2025-01-25 14:46,jedzenie,1,val
+836,"zamówiłem monitor 24"" w Apple Store premium :)",Apple Store,590.04,2025-03-15 03:53,elektronika,5,train
+75,Żabka Nano – woda gazowana 1l.,Żabka Nano,3.55,2025-01-01 16:16,napoje,0,val
+526,Orlen – żarówki H7 do auta,Orlen,113.94,2025-03-17 11:53,pojazdy_paliwo,3,train
+1380,abonament UPC: gaz 20l!,UPC,310.27,2024-12-13 02:30,uslugi_oplaty,9,train
+70,Carrefour Express – kefir x2.,Carrefour Express,13.46,2025-05-31 23:51,napoje,0,train
+964,rozrywka: gra wideo – Empik Go,Empik Go,85.11,2025-01-01 00:07,rozrywka,6,val
+1448,Vectra – abonament premium,Vectra,392.98,2025-09-02 17:04,uslugi_oplaty,9,train
+1145,obuwie/odzież: buty sportowe – New Balance.,New Balance,379.92,2024-10-28 09:08,odziez_obuwie,7,train
+861,akcesoria: karta pamięci 128GB z Mi Store,Mi Store,1407.77,2024-11-08 16:46,elektronika,5,val
+73,butelka cola z Freshmarket,Freshmarket,3.21,2025-06-12 01:43,napoje,0,train
+773,akcesoria: klawiatura z Apple Store,Apple Store,30.33,2025-07-27 03:43,elektronika,5,val
+177,biedronka – kanapka na wynos :),Biedronka,54.25,2025-02-20 02:06,jedzenie,1,val
+102,kupiłem herbata mrożona w Żabka Nano :),Żabka Nano,14.4,2024-11-16 15:31,napoje,0,train
+1490,abonament upc: telefon!,UPC,171.92,2025-01-03 19:01,uslugi_oplaty,9,train
+1010,bilet/abonament: bilet do kina (cinema city)!,Cinema City,19.89,2025-04-11 00:49,rozrywka,6,train
+1022,rozrywka: komiks – Multikino.,Multikino,180.03,2025-02-15 17:42,rozrywka,6,train
+778,"akcesoria: monitor 24"" z x-kom.",x-kom,1355.65,2025-05-21 18:34,elektronika,5,train
+194,kanapka pizza w Burger King,Burger King,50.91,2025-09-19 12:25,jedzenie,1,train
+1056,zakup: czapka w eobuwie.pl :),eobuwie.pl,294.29,2024-11-02 18:02,odziez_obuwie,7,train
+935,PlayStation Store – komiks!,PlayStation Store,115.04,2025-07-06 06:03,rozrywka,6,train
+813,kupiono słuchawki – RTV Euro AGD,RTV Euro AGD,1238.06,2025-09-11 22:21,elektronika,5,train
+932,rozrywka: ebook – multikino.,Multikino,41.19,2025-06-24 07:00,rozrywka,6,train
+587,kupiłem wycieraczki w AutoZone PL.,AutoZone PL,254.32,2025-08-04 10:15,pojazdy_paliwo,3,train
+859,kupiono mysz bezprzewodowa – apple store!,Apple Store,112.06,2025-07-29 15:23,elektronika,5,train
+10,zakup napój izotoniczny w Auchan.,Auchan,4.76,2025-01-21 01:31,napoje,0,val
+544,adBlue samochodowy z circle k!,Circle K,232.31,2025-07-03 20:40,pojazdy_paliwo,3,val
+273,obiad: sałatka w Burger King :),Burger King,48.7,2025-04-02 06:12,jedzenie,1,train
+1473,rachunek za prąd – inPost 1l.,inPost,266.62,2025-02-21 13:32,uslugi_oplaty,9,train
+1042,subskrypcja spotify: gra wideo.,Spotify,128.7,2025-05-10 02:31,rozrywka,6,train
+1431,opłata: telefon (pgnig) :),PGNiG,342.36,2025-07-20 16:06,uslugi_oplaty,9,train
+523,zatankowałem paliwo ON na circle k 20l :),Circle K,116.13,2024-11-18 23:15,pojazdy_paliwo,3,val
+62,zakup kawa mrożona w Carrefour Express małe.,Carrefour Express,11.78,2025-03-02 05:34,napoje,0,train
+865,neonet – słuchawki,Neonet,894.91,2024-11-17 03:34,elektronika,5,train
+1003,rozrywka: płyta CD – Empik :),Empik,72.42,2025-04-05 11:27,rozrywka,6,train
+1065,kupiłem skarpety w eobuwie.pl,eobuwie.pl,575.44,2024-12-16 17:56,odziez_obuwie,7,train
+137,Żabka – sok pomarańczowy duże.,Żabka,2.08,2025-07-21 19:45,napoje,0,train
+791,sprzęt: ładowarka (x-kom) :),x-kom,1019.51,2024-11-05 16:42,elektronika,5,train
+151,Auchan – sałatka na wynos duże.,Auchan,11.99,2025-08-17 18:49,jedzenie,1,train
+905,subskrypcja Multikino: audiobook!,Multikino,124.7,2025-04-27 20:15,rozrywka,6,val
+882,zamówiłem powerbank w RTV Euro AGD duże!,RTV Euro AGD,1412.63,2024-11-18 00:31,elektronika,5,train
+1181,H&M – koszula :),H&M,563.1,2025-05-21 18:26,odziez_obuwie,7,train
+1258,podróż SKM – opłata za bagaż 1l.,SKM,140.03,2025-01-28 21:52,transport_publiczny,8,train
+424,chemia domowa: tabletki do zmywarki – Lidl (promocja) :),Lidl,14.99,2025-03-08 11:11,dom_chemia,2,train
+190,zamówiłem sushi przez Burger King.,Burger King,14.67,2024-12-24 17:50,jedzenie,1,train
+596,serwis/eksploatacja: ładowanie auta – Moya premium.,Moya,371.57,2024-11-22 19:56,pojazdy_paliwo,3,train
+718,drogeria natura: plasterki!,Drogeria Natura,32.71,2024-10-13 09:43,zdrowie_uroda,4,test
+1300,przejazd ztm poznań: bilet miesięczny 1l :),ZTM Poznań,29.78,2025-05-31 09:44,transport_publiczny,8,train
+623,kupiłem szampon w DOZ.pl,DOZ.pl,153.36,2024-10-30 09:59,zdrowie_uroda,4,train
+785,morele.net – mysz bezprzewodowa :),Morele.net,689.27,2025-05-18 18:45,elektronika,5,train
+560,kupiłem paliwo Pb95 w orlen paczka 20l!,Orlen Paczka,181.78,2025-06-06 07:44,pojazdy_paliwo,3,train
+457,zatankowałem płyn do spryskiwaczy na amic!,Amic,133.94,2025-02-15 03:48,pojazdy_paliwo,3,train
+202,Żabka Cafe – pierogi na wynos :),Żabka Cafe,14.96,2025-05-20 15:04,jedzenie,1,train
+192,Biedronka – zestaw obiadowy na wynos.,Biedronka,51.99,2025-05-28 07:47,jedzenie,1,train
+842,zamówiłem pendrive 64GB w x-kom!,x-kom,470.59,2025-03-08 17:17,elektronika,5,train
+1082,kupiłem kurtka w Reserved!,Reserved,366.55,2025-06-15 03:14,odziez_obuwie,7,train
+1008,subskrypcja Empik Go: ebook,Empik Go,90.01,2024-12-25 22:36,rozrywka,6,train
+1235,podróż ZTM Poznań – bilet weekendowy 1l.,ZTM Poznań,142.62,2025-01-28 08:41,transport_publiczny,8,train
+1498,abonament t-mobile: telewizja,T-Mobile,296.51,2025-09-24 05:03,uslugi_oplaty,9,train
+1284,SKM – bilet miesięczny,SKM,171.16,2025-02-08 12:20,transport_publiczny,8,train
+520,Norauto – adBlue do auta :),Norauto,126.85,2025-02-25 04:49,pojazdy_paliwo,3,train
+411,zakup płyn do płukania (sklep: Drogeria Natura).,Drogeria Natura,62.22,2025-08-17 02:35,dom_chemia,2,train
+1325,transport: bilet semestralny – Bolt bez cukru.,Bolt,93.3,2025-04-24 23:44,transport_publiczny,8,train
+1388,usługa: telefon – UPC!,UPC,399.89,2025-08-20 17:46,uslugi_oplaty,9,train
+969,rozrywka: bilet do kina – Helios :),Helios,198.16,2025-03-17 02:23,rozrywka,6,train
+90,Żabka Nano – woda gazowana,Żabka Nano,7.91,2025-04-25 06:07,napoje,0,train
+1175,adidas – t-shirt,Adidas,225.34,2025-03-08 19:53,odziez_obuwie,7,train
+1136,kupiłem t-shirt w Zara!,Zara,412.33,2025-09-28 19:05,odziez_obuwie,7,train
+792,"kupiono monitor 24"" – x-kom.",x-kom,710.31,2025-08-23 23:08,elektronika,5,train
+941,bilet/abonament: bilet do kina (empik go)!,Empik Go,58.31,2024-11-28 19:45,rozrywka,6,train
+1406,abonament pge: telefon!,PGE,65.27,2024-10-20 06:38,uslugi_oplaty,9,train
+1345,podróż uber – bilet miesięczny 1l.,Uber,47.06,2025-09-27 06:04,transport_publiczny,8,train
+1170,obuwie/odzież: koszula – adidas (promocja)!,Adidas,71.48,2025-08-09 22:28,odziez_obuwie,7,train
+1250,pkp intercity – opłata za bagaż :),PKP Intercity,8.99,2024-12-29 18:29,transport_publiczny,8,train
+1287,ZTM Poznań – bilet miesięczny 2 szt.!,ZTM Poznań,170.82,2025-03-06 06:34,transport_publiczny,8,train
+828,sprzęt: ładowarka (x-kom) (promocja) :),x-kom,333.95,2025-08-25 02:44,elektronika,5,train
+1410,rachunek za abonament – poczta polska,Poczta Polska,39.2,2024-10-05 20:45,uslugi_oplaty,9,train
+378,kupiłem płyn do szyb w Hebe.,Hebe,23.24,2025-03-03 18:46,dom_chemia,2,train
+1375,usługa: hosting – Orange.,Orange,318.15,2025-01-25 04:51,uslugi_oplaty,9,train
+22,zakup tonik w Carrefour :),Carrefour,5.16,2025-02-03 01:15,napoje,0,train
+441,papier toaletowy z Leroy Merlin,Leroy Merlin,56.18,2025-04-23 22:13,dom_chemia,2,test
+376,pepco – żel do WC do domu :),Pepco,8.48,2025-04-16 16:12,dom_chemia,2,train
+1202,przejazd PKP Intercity: bilet weekendowy :),PKP Intercity,140.43,2025-02-20 13:58,transport_publiczny,8,train
+1106,obuwie/odzież: bluza – eobuwie.pl.,eobuwie.pl,111.91,2025-06-19 14:56,odziez_obuwie,7,train
+995,bilet/abonament: płyta CD (PlayStation Store) :),PlayStation Store,105.42,2025-05-15 00:54,rozrywka,6,test
+1275,przejazd jakdojade: bilet semestralny,Jakdojade,61.16,2025-04-01 22:15,transport_publiczny,8,train
+136,wpadłem po herbata mrożona do Freshmarket,Freshmarket,9.92,2024-10-31 16:10,napoje,0,train
+956,rozrywka: audiobook – playstation store bez cukru,PlayStation Store,34.29,2025-08-20 04:34,rozrywka,6,train
+795,Neonet – karta pamięci 128GB 20l!,Neonet,1182.47,2025-03-16 13:22,elektronika,5,train
+104,butelka napój izotoniczny z lewiatan,Lewiatan,6.22,2025-09-05 05:05,napoje,0,train
+119,wpadłem po kawa mrożona do Stokrotka!,Stokrotka,13.51,2024-11-02 10:34,napoje,0,val
+1303,podróż Koleje Mazowieckie – bilet miesięczny.,Koleje Mazowieckie,148.03,2024-12-07 14:13,transport_publiczny,8,test
+235,zamówiłem kanapka przez Auchan.,Auchan,29.26,2025-07-25 17:41,jedzenie,1,train
+1224,podróż Koleje Mazowieckie – przejazd.,Koleje Mazowieckie,283.6,2025-08-15 07:08,transport_publiczny,8,train
+598,Orlen – myjnia automatyczna do auta premium :),Orlen,171.48,2025-04-16 02:52,pojazdy_paliwo,3,train
+349,zakup tabletki do zmywarki (sklep: Pepco)!,Pepco,12.41,2024-11-01 07:10,dom_chemia,2,train
+229,kolacja pizza kupiona w Carrefour :),Carrefour,44.5,2025-02-03 20:36,jedzenie,1,train
+1457,usługa: prąd – Vectra małe :),Vectra,179.7,2025-08-21 23:26,uslugi_oplaty,9,train
+1225,FlixBus – bilet miesięczny :),FlixBus,87.72,2025-03-21 03:39,transport_publiczny,8,train
+1323,podróż SKM – bilet semestralny duże.,SKM,105.87,2025-02-18 09:58,transport_publiczny,8,test
+1210,ztm poznań – bilet miesięczny premium,ZTM Poznań,34.55,2025-06-17 03:55,transport_publiczny,8,train
+1383,opłata: woda (inPost) duże,inPost,63.55,2025-02-20 10:34,uslugi_oplaty,9,train
+397,płyn do naczyń z rossmann!,Rossmann,42.88,2025-07-13 22:37,dom_chemia,2,train
+6,Auchan – kefir,Auchan,10.6,2025-05-08 11:33,napoje,0,train
+256,obiad: burger w McDonald's (promocja),McDonald's,19.37,2025-02-12 03:24,jedzenie,1,train
+1489,abonament T-Mobile: telewizja :),T-Mobile,195.28,2024-10-08 09:09,uslugi_oplaty,9,test
+1402,usługa: kurier – PGNiG.,PGNiG,222.89,2025-08-03 15:10,uslugi_oplaty,9,train
+204,kanapka pierogi w auchan,Auchan,14.69,2025-08-15 02:04,jedzenie,1,train
+79,kupiłem woda gazowana w Auchan,Auchan,9.5,2024-10-17 13:18,napoje,0,train
+159,mcdonald's – sushi na wynos 20l!,McDonald's,19.78,2025-07-25 10:23,jedzenie,1,train
+113,zakup cola w Lidl.,Lidl,8.9,2025-05-17 09:11,napoje,0,train
+437,chemia domowa: płyn do szyb – Lidl :),Lidl,59.12,2024-11-12 15:42,dom_chemia,2,train
+340,zakup papier toaletowy (sklep: Leroy Merlin) małe :),Leroy Merlin,41.58,2024-12-26 07:21,dom_chemia,2,val
+616,Douglas: odżywka.,Douglas,159.45,2025-04-19 23:56,zdrowie_uroda,4,train
+298,Pyszne.pl – zupa na wynos :),Pyszne.pl,36.41,2025-02-28 10:40,jedzenie,1,train
+41,Carrefour Online – woda gazowana!,Carrefour Online,4.9,2024-10-31 08:02,napoje,0,test
+1133,obuwie/odzież: koszula – CCC 2 szt. :),CCC,135.34,2025-06-21 02:47,odziez_obuwie,7,train
+301,kupiłem płyn do płukania w Drogeria Natura.,Drogeria Natura,40.07,2024-12-01 21:17,dom_chemia,2,val
+781,"RTV Euro AGD – monitor 24"" :)",RTV Euro AGD,694.77,2025-08-06 14:32,elektronika,5,train
+1269,bilet: bilet dobowy (flixbus) 1l,FlixBus,279.08,2024-11-23 10:18,transport_publiczny,8,train
+1080,ubrania: sukienka (house)!,House,307.18,2025-04-24 10:37,odziez_obuwie,7,test
+530,zatankowałem paliwo Pb95 na Amic małe.,Amic,15.88,2025-05-14 20:20,pojazdy_paliwo,3,train
+1226,ZTM Poznań – bilet dobowy!,ZTM Poznań,130.87,2025-05-13 19:31,transport_publiczny,8,train
+600,inter cars – żarówki H7 do auta małe,Inter Cars,334.5,2025-06-26 03:34,pojazdy_paliwo,3,train
+1434,usługa: gaz – Plus.,Plus,105.04,2025-09-22 18:57,uslugi_oplaty,9,train
+1112,eobuwie.pl – koszula :),eobuwie.pl,200.9,2025-04-23 08:15,odziez_obuwie,7,train
+549,kupiłem paliwo Pb95 w Moya duże,Moya,310.89,2024-10-15 05:29,pojazdy_paliwo,3,train
+725,DOZ.pl: plasterki!,DOZ.pl,86.25,2025-04-26 10:58,zdrowie_uroda,4,train
+1468,rachunek za kurier – Veolia premium.,Veolia,52.31,2025-08-03 01:35,uslugi_oplaty,9,test
+1103,zakup: t-shirt w Nike duże,Nike,540.66,2025-09-18 04:19,odziez_obuwie,7,train
+475,zatankowałem wycieraczki na Inter Cars 20l,Inter Cars,99.63,2025-03-20 10:21,pojazdy_paliwo,3,train
+186,zamówiłem pierogi przez Żabka Cafe.,Żabka Cafe,42.73,2024-10-05 11:52,jedzenie,1,test
+515,kupiłem paliwo ON w BP małe.,BP,99.45,2025-05-10 23:47,pojazdy_paliwo,3,train
+1153,ubrania: czapka (Zara) :),Zara,577.45,2025-02-09 13:29,odziez_obuwie,7,test
+1314,podróż Polregio – bilet jednorazowy,Polregio,109.1,2025-09-14 20:40,transport_publiczny,8,train
+904,rozrywka: gra wideo – Cinema City :),Cinema City,191.47,2025-06-20 09:32,rozrywka,6,train
+1338,transport: bilet jednorazowy – SKM,SKM,133.24,2025-09-03 04:36,transport_publiczny,8,train
+729,kosmetyki: żel pod prysznic – DOZ.pl,DOZ.pl,35.53,2025-03-11 15:50,zdrowie_uroda,4,train
+132,Kaufland – energetyk :),Kaufland,2.87,2025-08-21 12:00,napoje,0,train
+1220,bilet: bilet jednorazowy (Polregio) bez cukru :),Polregio,271.57,2025-04-05 10:02,transport_publiczny,8,train
+98,wpadłem po kawa mrożona do Kaufland.,Kaufland,13.3,2024-10-11 06:51,napoje,0,train
+421,IKEA – płyn do naczyń do domu.,IKEA,62.97,2024-12-20 07:46,dom_chemia,2,train
+629,apteka super-pharm – plasterki 20l :),Super-Pharm,195.2,2025-07-26 12:19,zdrowie_uroda,4,val
+222,kanapka wrap w pyszne.pl.,Pyszne.pl,31.63,2024-11-08 20:54,jedzenie,1,train
+463,kupiłem płyn chłodniczy w circle k,Circle K,164.75,2025-01-19 13:45,pojazdy_paliwo,3,train
+1177,ubrania: czapka (4F)!,4F,483.93,2025-02-21 00:47,odziez_obuwie,7,train
+1122,zakup: kurtka w Nike.,Nike,203.32,2025-01-29 07:22,odziez_obuwie,7,train
+1396,rachunek za internet – PGNiG.,PGNiG,60.0,2024-10-31 21:04,uslugi_oplaty,9,train
+974,bilet/abonament: komiks (Spotify),Spotify,32.57,2025-03-13 23:08,rozrywka,6,train
+481,Circle K – paliwo Pb95 do auta :),Circle K,265.27,2024-10-16 04:01,pojazdy_paliwo,3,train
+619,kosmetyki: płyn micelarny – Ziko Apteka!,Ziko Apteka,113.21,2025-01-30 02:23,zdrowie_uroda,4,val
+1189,kupiłem t-shirt w Answear (promocja) :),Answear,120.65,2025-09-11 04:05,odziez_obuwie,7,train
+346,ikea – żel do WC do domu :),IKEA,18.77,2025-01-07 06:47,dom_chemia,2,train
+389,kupiłem papier toaletowy w leroy merlin,Leroy Merlin,57.55,2024-11-30 01:45,dom_chemia,2,train
+1115,zakup: t-shirt w H&M,H&M,289.89,2025-03-04 15:08,odziez_obuwie,7,train
+97,Żabka – energetyk :),Żabka,13.25,2025-02-16 20:57,napoje,0,train
+647,suplement: witamina D (apteka gemini)!,Apteka Gemini,190.49,2024-11-11 10:42,zdrowie_uroda,4,train
+252,kanapka makaron w McDonald's :),McDonald's,23.35,2025-06-25 04:13,jedzenie,1,train
+85,zakup energetyk w lidl 2 szt..,Lidl,7.71,2025-02-05 16:08,napoje,0,train
+95,butelka herbata mrożona z Auchan bez cukru!,Auchan,6.99,2024-11-30 21:40,napoje,0,val
+557,serwis/eksploatacja: paliwo Pb95 – Lotos bez cukru :),Lotos,311.79,2025-07-29 09:57,pojazdy_paliwo,3,test
+259,obiad: zupa w kfc.,KFC,50.39,2025-05-20 02:22,jedzenie,1,test
+487,zatankowałem wycieraczki na BP :),BP,372.97,2025-03-11 18:46,pojazdy_paliwo,3,train
+837,"akcesoria: monitor 24"" z Media Markt",Media Markt,864.41,2024-10-06 04:52,elektronika,5,test
+500,kupiłem płyn chłodniczy w Norauto.,Norauto,165.17,2024-12-12 10:24,pojazdy_paliwo,3,train
+1097,ubrania: kurtka (new balance) :),New Balance,465.68,2024-10-31 13:10,odziez_obuwie,7,train
+1315,bilet: bilet dobowy (polregio) (promocja) :),Polregio,131.04,2025-05-16 02:58,transport_publiczny,8,train
+1478,usługa: gaz – Canal+ 20l :),Canal+,368.58,2025-07-16 23:53,uslugi_oplaty,9,train
+503,serwis/eksploatacja: płyn do spryskiwaczy – moya premium.,Moya,152.71,2025-01-21 01:14,pojazdy_paliwo,3,test
+708,Rossmann: witamina D bez cukru :),Rossmann,51.11,2025-10-02 10:11,zdrowie_uroda,4,train
+636,ziko apteka: maska do włosów!,Ziko Apteka,117.99,2024-11-01 04:36,zdrowie_uroda,4,train
+602,kosmetyki: pasta do zębów – Drogeria Natura bez cukru.,Drogeria Natura,116.47,2024-10-21 03:52,zdrowie_uroda,4,train
+764,sprzęt: powerbank (RTV Euro AGD).,RTV Euro AGD,688.09,2025-09-19 12:46,elektronika,5,train
+101,kupiłem woda gazowana w Carrefour Drive!,Carrefour Drive,2.97,2025-05-21 03:48,napoje,0,val
+552,żarówki H7 samochodowy z bp,BP,242.14,2025-05-03 12:41,pojazdy_paliwo,3,train
+393,kupiłem proszek do prania w Auchan.,Auchan,32.91,2025-04-17 03:11,dom_chemia,2,train
+485,zatankowałem myjnia automatyczna na circle k.,Circle K,322.33,2024-11-22 15:44,pojazdy_paliwo,3,train
+262,kolacja pierogi kupiona w KFC x2,KFC,19.95,2024-10-13 19:57,jedzenie,1,train
+745,apteka ziko apteka – odżywka!,Ziko Apteka,127.92,2025-08-16 15:33,zdrowie_uroda,4,train
+777,sprzęt: powerbank (apple store) bez cukru :),Apple Store,225.57,2025-08-05 04:25,elektronika,5,train
+1069,obuwie/odzież: buty sportowe – Adidas.,Adidas,233.6,2024-10-19 00:55,odziez_obuwie,7,train
+512,kupiłem olej silnikowy w Amic 2 szt. :),Amic,115.79,2025-02-18 02:40,pojazdy_paliwo,3,train
+33,butelka sok pomarańczowy z Auchan,Auchan,10.68,2024-12-24 04:28,napoje,0,train
+504,kupiłem żarówki H7 w AutoZone PL (promocja)!,AutoZone PL,391.92,2024-10-17 06:35,pojazdy_paliwo,3,train
+696,kupiłem plasterki w Ziko Apteka!,Ziko Apteka,38.96,2025-08-05 13:07,zdrowie_uroda,4,train
+803,kupiono pendrive 64GB – Komputronik.,Komputronik,26.69,2024-11-14 16:00,elektronika,5,test
+1412,usługa: prąd – HBO Max duże,HBO Max,98.26,2025-05-15 09:30,uslugi_oplaty,9,train
+630,suplement: pasta do zębów (Hebe) :),Hebe,105.81,2024-12-25 00:03,zdrowie_uroda,4,train
+651,kosmetyki: plasterki – ziko apteka!,Ziko Apteka,125.18,2025-07-03 17:56,zdrowie_uroda,4,train
+490,zatankowałem paliwo Pb95 na circle k małe.,Circle K,271.17,2025-03-09 20:15,pojazdy_paliwo,3,train
+604,kupiłem płyn micelarny w Hebe,Hebe,174.0,2025-04-28 15:33,zdrowie_uroda,4,train
+1236,bilet: bilet miesięczny (flixbus)!,FlixBus,3.95,2025-08-29 22:52,transport_publiczny,8,train
+1096,obuwie/odzież: koszula – cropp :),Cropp,386.16,2025-04-03 09:12,odziez_obuwie,7,train
+1076,kupiłem bluza w deichmann małe,Deichmann,189.53,2024-10-03 23:32,odziez_obuwie,7,train
+214,obiad: makaron w Auchan.,Auchan,44.65,2024-10-14 15:56,jedzenie,1,train
+1419,upc – telewizja :),UPC,104.67,2025-01-23 06:50,uslugi_oplaty,9,train
+398,chemia domowa: płyn do płukania – Hebe :),Hebe,67.78,2025-03-21 14:25,dom_chemia,2,train
+823,kupiono etui do telefonu – x-kom bez cukru.,x-kom,789.18,2024-11-12 09:26,elektronika,5,train
+308,płyn do płukania z Hebe :),Hebe,18.95,2024-10-16 09:31,dom_chemia,2,train
+1021,kupiłem bilet na koncert w Steam!,Steam,111.38,2025-07-17 13:19,rozrywka,6,train
+715,suplement: płyn micelarny (DOZ.pl) (promocja).,DOZ.pl,79.62,2025-01-28 01:06,zdrowie_uroda,4,train
+11,zakup woda gazowana w carrefour drive bez cukru.,Carrefour Drive,11.71,2025-02-25 20:02,napoje,0,train
+1068,obuwie/odzież: bluza – 4F x2 :),4F,38.16,2025-05-10 02:01,odziez_obuwie,7,train
+1469,abonament Plus: telefon bez cukru,Plus,192.89,2025-08-09 11:13,uslugi_oplaty,9,train
+367,papier toaletowy z Hebe.,Hebe,11.83,2024-12-29 02:16,dom_chemia,2,train
+433,chemia domowa: płyn do naczyń – carrefour,Carrefour,48.9,2025-06-23 05:39,dom_chemia,2,train
+122,kupiłem woda gazowana w Carrefour Online,Carrefour Online,2.66,2025-04-16 07:19,napoje,0,train
+464,zatankowałem płyn chłodniczy na Circle K (promocja)!,Circle K,230.88,2024-12-17 16:32,pojazdy_paliwo,3,train
+835,sprzęt: ładowarka (Morele.net)!,Morele.net,1146.5,2025-01-17 17:58,elektronika,5,train
+69,zakup woda gazowana w Kaufland.,Kaufland,10.01,2024-12-31 22:58,napoje,0,train
+1050,bilet/abonament: abonament (Helios) małe.,Helios,20.28,2025-08-09 16:50,rozrywka,6,val
+1354,opłata: telefon (HBO Max) :),HBO Max,86.98,2024-12-29 20:14,uslugi_oplaty,9,train
+191,kolacja pizza kupiona w Burger King,Burger King,34.94,2025-05-01 09:17,jedzenie,1,train
+213,Żabka Cafe – zupa na wynos.,Żabka Cafe,39.72,2025-06-27 07:10,jedzenie,1,train
+1442,usługa: prąd – hbo max.,HBO Max,138.91,2024-12-15 22:01,uslugi_oplaty,9,train
+1187,obuwie/odzież: buty sportowe – H&M,H&M,271.2,2024-11-22 03:05,odziez_obuwie,7,train
+966,kupiłem bilet na koncert w GOG.,GOG,199.4,2024-10-06 19:57,rozrywka,6,val
+17,carrefour drive – kawa mrożona premium,Carrefour Drive,3.11,2025-01-28 11:39,napoje,0,train
+954,Empik Go – bilet na koncert.,Empik Go,138.81,2025-06-05 18:56,rozrywka,6,train
+986,subskrypcja Empik Go: gra wideo :),Empik Go,188.64,2025-07-21 21:14,rozrywka,6,train
+99,butelka cola z carrefour express :),Carrefour Express,7.02,2024-10-28 18:18,napoje,0,train
+1374,usługa: kurier – Veolia,Veolia,334.35,2025-09-02 22:04,uslugi_oplaty,9,train
+1326,bilet: bilet jednorazowy (FlixBus) duże :),FlixBus,126.37,2025-09-22 04:52,transport_publiczny,8,train
+215,Biedronka – pierogi na wynos.,Biedronka,22.97,2024-12-13 16:53,jedzenie,1,train
+998,subskrypcja Steam: gra wideo,Steam,87.04,2024-11-22 07:29,rozrywka,6,train
+416,zakup płyn do szyb (sklep: Castorama),Castorama,33.7,2025-05-28 23:05,dom_chemia,2,train
+248,obiad: zupa w Subway.,Subway,23.77,2025-09-26 07:28,jedzenie,1,train
+314,chemia domowa: worki na śmieci – Drogeria Natura,Drogeria Natura,63.38,2025-07-24 10:50,dom_chemia,2,train
+960,kupiłem abonament w Xbox,Xbox,132.36,2025-03-23 15:40,rozrywka,6,train
+1088,obuwie/odzież: bluza – reserved :),Reserved,81.98,2025-02-05 11:05,odziez_obuwie,7,train
+148,zakup sok pomarańczowy w carrefour online (promocja)!,Carrefour Online,11.88,2024-11-02 12:16,napoje,0,train
+508,kupiłem wycieraczki w Amic.,Amic,144.21,2025-03-07 11:05,pojazdy_paliwo,3,train
+111,zakup cola w Kaufland!,Kaufland,10.17,2024-11-15 18:25,napoje,0,train
+1039,rozrywka: abonament – empik :),Empik,36.95,2025-06-11 14:13,rozrywka,6,train
+1308,polregio – opłata za bagaż bez cukru :),Polregio,206.83,2025-09-27 22:46,transport_publiczny,8,train
+1372,rachunek za telewizja – Canal+!,Canal+,81.81,2025-02-06 06:58,uslugi_oplaty,9,train
+911,Spotify – abonament :),Spotify,95.68,2025-05-27 07:55,rozrywka,6,train
+711,apteka Ziko Apteka – pasta do zębów,Ziko Apteka,170.29,2025-07-11 20:24,zdrowie_uroda,4,train
+160,kanapka sałatka w Pyszne.pl,Pyszne.pl,42.42,2024-11-21 09:49,jedzenie,1,train
+465,kupiłem myjnia automatyczna w shell!,Shell,34.52,2025-03-28 07:25,pojazdy_paliwo,3,train
+1466,usługa: internet – pgnig!,PGNiG,268.56,2025-06-11 11:47,uslugi_oplaty,9,train
+1252,przejazd ZTM Warszawa: bilet miesięczny premium :),ZTM Warszawa,114.84,2025-02-26 12:13,transport_publiczny,8,train
+232,kolacja zupa kupiona w sphinx premium :),Sphinx,12.73,2025-01-14 23:36,jedzenie,1,train
+109,netto – energetyk :),Netto,5.57,2024-12-17 16:38,napoje,0,train
+844,sprzęt: pendrive 64GB (Morele.net),Morele.net,315.8,2024-12-01 20:12,elektronika,5,train
+1391,abonament UPC: telewizja (promocja)!,UPC,375.15,2025-07-17 14:36,uslugi_oplaty,9,train
+1358,UPC – abonament :),UPC,12.54,2025-01-15 22:56,uslugi_oplaty,9,train
+768,kupiono kabel USB-C – Media Markt,Media Markt,1461.58,2025-06-24 05:43,elektronika,5,train
+360,worki na śmieci z Rossmann :),Rossmann,37.56,2025-03-24 02:53,dom_chemia,2,train
+1271,przejazd FlixBus: bilet miesięczny bez cukru :),FlixBus,115.06,2025-03-19 15:57,transport_publiczny,8,train
+225,lidl – zupa na wynos!,Lidl,59.05,2025-02-01 03:28,jedzenie,1,train
+403,Hebe – ręczniki papierowe do domu,Hebe,44.01,2025-09-08 17:21,dom_chemia,2,train
+1437,rachunek za gaz – Vectra (promocja).,Vectra,345.38,2024-10-09 06:37,uslugi_oplaty,9,test
+536,serwis/eksploatacja: płyn chłodniczy – moya :),Moya,125.31,2025-05-21 21:04,pojazdy_paliwo,3,train
+1428,usługa: telefon – Canal+!,Canal+,305.06,2025-06-22 05:33,uslugi_oplaty,9,val
+562,wycieraczki samochodowy z BP bez cukru!,BP,89.48,2025-01-09 05:52,pojazdy_paliwo,3,train
+1200,ccc – buty sportowe.,CCC,65.04,2025-05-28 21:09,odziez_obuwie,7,train
+750,kosmetyki: krem do twarzy – cefarm 2 szt. :),Cefarm,86.77,2025-08-31 18:14,zdrowie_uroda,4,train
+1254,transport: opłata za bagaż – Koleje Mazowieckie,Koleje Mazowieckie,121.01,2025-06-07 00:04,transport_publiczny,8,test
+120,butelka kefir z Stokrotka duże!,Stokrotka,7.76,2025-06-05 03:21,napoje,0,train
+884,zamówiłem ładowarka w Samsung Brand Store!,Samsung Brand Store,1283.84,2025-05-06 10:07,elektronika,5,train
+343,kupiłem żel do WC w leroy merlin.,Leroy Merlin,13.84,2025-02-09 13:17,dom_chemia,2,test
+965,bilet/abonament: audiobook (Helios).,Helios,37.72,2024-10-27 16:25,rozrywka,6,train
+701,suplement: plasterki (apteka gemini) premium!,Apteka Gemini,93.63,2025-08-17 04:24,zdrowie_uroda,4,test
+1493,usługa: telewizja – Canal+ :),Canal+,379.18,2024-12-17 02:31,uslugi_oplaty,9,train
+1389,usługa: kurier – hbo max.,HBO Max,27.69,2025-05-29 08:51,uslugi_oplaty,9,val
+825,akcesoria: powerbank z Media Markt,Media Markt,1138.49,2025-08-01 00:08,elektronika,5,train
+681,apteka Rossmann – szampon małe!,Rossmann,33.48,2025-05-05 06:46,zdrowie_uroda,4,train
+564,moya – płyn do spryskiwaczy do auta.,Moya,30.7,2024-11-02 14:23,pojazdy_paliwo,3,train
+1256,bilet: bilet jednorazowy (Jakdojade)!,Jakdojade,20.5,2025-01-24 06:01,transport_publiczny,8,val
+5,Kaufland – kefir,Kaufland,14.65,2025-03-24 11:52,napoje,0,train
+1438,opłata: hosting (pge) :),PGE,218.79,2025-08-10 19:13,uslugi_oplaty,9,val
+107,butelka woda mineralna z Lewiatan!,Lewiatan,2.96,2025-04-09 20:08,napoje,0,train
+533,serwis/eksploatacja: płyn do spryskiwaczy – Amic 1l.,Amic,392.85,2024-11-07 02:36,pojazdy_paliwo,3,train
+43,zakup energetyk w Biedronka,Biedronka,3.41,2025-02-23 02:41,napoje,0,test
+880,Samsung Brand Store – powerbank 2 szt.!,Samsung Brand Store,340.13,2025-05-21 15:16,elektronika,5,train
+1404,rachunek za telefon – Veolia duże :),Veolia,260.49,2024-12-29 10:21,uslugi_oplaty,9,test
+1148,zakup: czapka w deichmann 2 szt.!,Deichmann,597.61,2025-06-25 00:50,odziez_obuwie,7,test
+430,chemia domowa: papier toaletowy – IKEA!,IKEA,18.86,2024-11-17 16:09,dom_chemia,2,train
+84,kupiłem woda gazowana w Carrefour Online!,Carrefour Online,7.53,2024-12-29 06:46,napoje,0,train
+1176,kupiłem sukienka w Cropp :),Cropp,126.23,2025-06-18 19:35,odziez_obuwie,7,val
+710,Apteka Gemini: ibuprofen.,Apteka Gemini,119.56,2024-12-18 00:32,zdrowie_uroda,4,train
+211,McDonald's – pierogi na wynos!,McDonald's,29.34,2024-11-23 22:32,jedzenie,1,train
+1130,ubrania: czapka (h&m) x2,H&M,394.44,2025-03-01 08:09,odziez_obuwie,7,train
+588,kupiłem płyn chłodniczy w orlen :),Orlen,221.97,2025-09-30 18:31,pojazdy_paliwo,3,test
+992,kupiłem gra wideo w Empik.,Empik,163.16,2024-10-20 20:52,rozrywka,6,train
+958,multikino – gra wideo,Multikino,40.44,2025-04-19 01:38,rozrywka,6,train
+648,suplement: ibuprofen (doz.pl)!,DOZ.pl,180.03,2024-10-12 09:11,zdrowie_uroda,4,test
+862,sprzęt: powerbank (Media Markt),Media Markt,1025.06,2025-02-06 23:04,elektronika,5,train
+1361,PGE – abonament!,PGE,232.69,2025-07-16 04:17,uslugi_oplaty,9,train
+614,Rossmann: maska do włosów,Rossmann,194.95,2025-02-06 20:19,zdrowie_uroda,4,train
+149,butelka woda gazowana z Freshmarket :),Freshmarket,10.85,2024-12-17 17:47,napoje,0,train
+1264,FlixBus – bilet jednorazowy x2 :),FlixBus,101.32,2025-09-01 18:58,transport_publiczny,8,train
+519,kupiłem myjnia automatyczna w BP 2 szt.,BP,10.04,2025-07-26 03:09,pojazdy_paliwo,3,val
+352,płyn do płukania z lidl premium!,Lidl,7.28,2025-02-01 14:06,dom_chemia,2,train
+44,butelka kawa mrożona z Freshmarket :),Freshmarket,13.69,2025-06-28 06:25,napoje,0,test
+169,zamówiłem sałatka przez mcdonald's :),McDonald's,13.78,2025-05-09 07:08,jedzenie,1,train
+697,kosmetyki: plasterki – douglas bez cukru,Douglas,135.79,2025-04-10 10:04,zdrowie_uroda,4,train
+553,Lotos – ładowanie auta do auta.,Lotos,145.69,2025-02-23 00:28,pojazdy_paliwo,3,train
+772,sprzęt: klawiatura (neonet),Neonet,445.94,2025-05-22 06:48,elektronika,5,train
+1110,ubrania: sukienka (ccc).,CCC,417.65,2025-04-18 07:58,odziez_obuwie,7,val
+1453,UPC – woda bez cukru!,UPC,361.09,2025-01-22 07:49,uslugi_oplaty,9,train
+661,suplement: plasterki (sephora) (promocja) :),Sephora,133.54,2025-02-03 19:25,zdrowie_uroda,4,train
+368,zakup worki na śmieci (sklep: auchan) 20l :),Auchan,22.86,2025-05-18 20:24,dom_chemia,2,test
+341,kupiłem proszek do prania w pepco 1l!,Pepco,18.68,2025-03-12 02:44,dom_chemia,2,train
+141,kupiłem tonik w Freshmarket premium :),Freshmarket,8.85,2025-04-29 13:13,napoje,0,train
+260,kolacja burger kupiona w Biedronka!,Biedronka,23.6,2025-08-22 17:33,jedzenie,1,train
+617,kosmetyki: ibuprofen – apteka gemini!,Apteka Gemini,62.19,2025-04-07 18:51,zdrowie_uroda,4,train
+949,xbox – płyta CD,Xbox,28.4,2025-01-09 14:03,rozrywka,6,train
+1499,usługa: abonament – Plus.,Plus,281.77,2025-04-15 02:36,uslugi_oplaty,9,train
+369,Drogeria Natura – proszek do prania do domu :),Drogeria Natura,68.13,2024-12-06 06:52,dom_chemia,2,train
+418,kupiłem żel do WC w pepco!,Pepco,27.18,2025-05-14 12:55,dom_chemia,2,train
+556,serwis/eksploatacja: płyn chłodniczy – lotos :),Lotos,67.72,2025-04-14 11:57,pojazdy_paliwo,3,val
+692,kupiłem odżywka w apteka gemini!,Apteka Gemini,168.31,2025-01-09 18:06,zdrowie_uroda,4,train
+507,paliwo Pb95 samochodowy z lotos 1l.,Lotos,195.85,2024-11-15 10:59,pojazdy_paliwo,3,val
+770,kupiono kabel USB-C – RTV Euro AGD :),RTV Euro AGD,1243.48,2025-01-23 11:13,elektronika,5,train
+689,Sephora: płyn micelarny,Sephora,44.16,2025-02-11 12:22,zdrowie_uroda,4,train
+834,"x-kom – monitor 24"" :)",x-kom,729.55,2025-04-27 19:59,elektronika,5,train
+152,kolacja burger kupiona w Auchan,Auchan,31.39,2024-12-14 18:15,jedzenie,1,test
+1217,transport: przejazd – Polregio.,Polregio,104.45,2025-08-04 12:01,transport_publiczny,8,val
+786,Media Markt – powerbank.,Media Markt,1421.92,2024-12-16 10:14,elektronika,5,train
+857,akcesoria: karta pamięci 128GB z RTV Euro AGD 20l.,RTV Euro AGD,69.64,2025-01-23 15:42,elektronika,5,test
+1476,usługa: internet – plus małe,Plus,344.23,2024-11-16 12:51,uslugi_oplaty,9,train
+982,bilet/abonament: planszówka (Spotify),Spotify,57.18,2025-09-09 21:30,rozrywka,6,train
+412,Auchan – płyn do płukania do domu.,Auchan,59.49,2024-10-14 22:36,dom_chemia,2,train
+595,serwis/eksploatacja: paliwo ON – Orlen,Orlen,198.63,2024-10-15 18:28,pojazdy_paliwo,3,test
+1352,opłata: abonament (canal+).,Canal+,45.63,2025-06-27 14:34,uslugi_oplaty,9,train
+417,kupiłem worki na śmieci w Leroy Merlin,Leroy Merlin,6.75,2025-07-14 21:33,dom_chemia,2,train
+356,chemia domowa: tabletki do zmywarki – Drogeria Natura premium!,Drogeria Natura,30.22,2024-10-16 05:19,dom_chemia,2,train
+1101,kupiłem pasek w zara (promocja),Zara,83.57,2025-04-11 02:57,odziez_obuwie,7,val
+753,neonet – mysz bezprzewodowa!,Neonet,971.78,2025-09-11 14:56,elektronika,5,val
+329,Auchan – papier toaletowy do domu!,Auchan,20.28,2025-01-12 13:02,dom_chemia,2,train
+150,netto – kawa mrożona 20l.,Netto,12.35,2024-12-05 13:05,napoje,0,train
+554,serwis/eksploatacja: olej silnikowy – BP :),BP,31.11,2025-01-08 13:07,pojazdy_paliwo,3,train
+565,kupiłem wycieraczki w AutoZone PL małe!,AutoZone PL,392.12,2025-01-15 16:21,pojazdy_paliwo,3,train
+744,rossmann: płyn micelarny małe!,Rossmann,103.41,2025-08-25 21:14,zdrowie_uroda,4,train
+1459,orange – przechowalnia paczek premium!,Orange,259.96,2025-09-08 21:26,uslugi_oplaty,9,train
+675,apteka Douglas – pasta do zębów premium :),Douglas,42.19,2025-03-26 09:58,zdrowie_uroda,4,train
+383,kupiłem ręczniki papierowe w Auchan x2.,Auchan,7.76,2025-09-08 08:33,dom_chemia,2,train
+168,obiad: sushi w papa john's 20l!,Papa John's,47.46,2025-02-04 23:48,jedzenie,1,val
+558,olej silnikowy samochodowy z Inter Cars!,Inter Cars,104.5,2025-05-20 01:07,pojazdy_paliwo,3,train
+484,serwis/eksploatacja: wycieraczki – Moya!,Moya,343.45,2024-10-31 10:40,pojazdy_paliwo,3,train
+841,sprzęt: mysz bezprzewodowa (allegro) :),Allegro,396.91,2025-08-06 10:53,elektronika,5,train
+1328,bilet: bilet miesięczny (Uber) :),Uber,166.37,2025-04-06 08:01,transport_publiczny,8,val
+1219,przejazd MPK Kraków: bilet semestralny :),MPK Kraków,223.63,2025-07-31 12:34,transport_publiczny,8,test
+613,apteka Rossmann – witamina D małe!,Rossmann,143.3,2024-12-03 17:34,zdrowie_uroda,4,train
+91,wpadłem po herbata mrożona do Biedronka bez cukru :),Biedronka,7.37,2025-06-28 22:04,napoje,0,train
+373,zakup papier toaletowy (sklep: Castorama),Castorama,11.57,2024-12-23 01:52,dom_chemia,2,train
+1228,PKP Intercity – bilet weekendowy!,PKP Intercity,31.5,2024-12-24 21:39,transport_publiczny,8,train
+1037,Empik Go – bilet do kina duże,Empik Go,48.44,2025-01-30 19:30,rozrywka,6,train
+761,"sprzęt: monitor 24"" (komputronik).",Komputronik,461.82,2025-06-05 05:14,elektronika,5,val
+869,kupiono kabel USB-C – rtv euro agd :),RTV Euro AGD,157.31,2025-03-07 06:32,elektronika,5,val
+733,apteka Super-Pharm – witamina D :),Super-Pharm,138.2,2025-07-04 01:49,zdrowie_uroda,4,train
+238,kolacja makaron kupiona w McDonald's :),McDonald's,50.81,2025-05-30 00:05,jedzenie,1,train
+1098,Cropp – buty sportowe,Cropp,79.89,2024-12-02 11:21,odziez_obuwie,7,test
+501,ładowanie auta samochodowy z Inter Cars duże :),Inter Cars,345.56,2025-07-06 00:20,pojazdy_paliwo,3,train
+1246,bilet: bilet weekendowy (ZTM Warszawa) (promocja) :),ZTM Warszawa,258.34,2025-06-08 04:36,transport_publiczny,8,train
+573,serwis/eksploatacja: adBlue – BP duże!,BP,293.56,2025-04-23 01:01,pojazdy_paliwo,3,train
+446,kupiłem papier toaletowy w Rossmann x2!,Rossmann,68.18,2024-12-31 21:27,dom_chemia,2,train
+1004,subskrypcja Spotify: gra wideo 20l!,Spotify,26.1,2025-01-13 10:01,rozrywka,6,test
+856,zamówiłem powerbank w Apple Store.,Apple Store,1025.62,2024-10-05 03:15,elektronika,5,test
+936,subskrypcja xbox: audiobook :),Xbox,23.67,2025-07-25 15:57,rozrywka,6,train
+1186,kupiłem t-shirt w Reserved,Reserved,338.21,2025-09-07 01:38,odziez_obuwie,7,train
+666,apteka cefarm – maska do włosów :),Cefarm,157.31,2025-09-24 23:22,zdrowie_uroda,4,train
+2,kupiłem woda mineralna w carrefour express premium,Carrefour Express,9.3,2024-11-04 15:53,napoje,0,train
+830,zamówiłem ładowarka w apple store 20l!,Apple Store,1452.53,2025-01-13 22:20,elektronika,5,train
+459,olej silnikowy samochodowy z circle k.,Circle K,352.38,2025-02-09 00:05,pojazdy_paliwo,3,test
+1403,rachunek za przechowalnia paczek – Veolia.,Veolia,142.98,2025-01-26 20:58,uslugi_oplaty,9,test
+947,bilet/abonament: gra wideo (empik) :),Empik,93.74,2024-11-18 10:32,rozrywka,6,train
+193,obiad: makaron w Auchan,Auchan,34.13,2025-07-08 19:50,jedzenie,1,val
+893,kupiono kabel USB-C – morele.net duże.,Morele.net,464.53,2024-10-19 06:15,elektronika,5,train
+279,kolacja burger kupiona w sphinx 2 szt.!,Sphinx,45.19,2025-03-24 11:59,jedzenie,1,val
+688,kosmetyki: płyn micelarny – ziko apteka duże :),Ziko Apteka,101.36,2025-01-07 10:57,zdrowie_uroda,4,train
+1384,usługa: internet – inPost!,inPost,158.36,2025-02-17 00:02,uslugi_oplaty,9,train
+274,kanapka pierogi w Papa John's!,Papa John's,23.84,2025-03-15 03:34,jedzenie,1,test
+822,sprzęt: powerbank (Apple Store),Apple Store,69.9,2025-04-15 01:41,elektronika,5,train
+208,Carrefour – wrap na wynos duże,Carrefour,58.95,2024-12-09 04:37,jedzenie,1,train
+1114,zakup: kurtka w h&m premium,H&M,548.31,2025-05-11 09:34,odziez_obuwie,7,train
+737,kosmetyki: plasterki – Ziko Apteka małe :),Ziko Apteka,154.69,2024-12-15 16:56,zdrowie_uroda,4,test
+289,zamówiłem burger przez Lidl x2,Lidl,49.57,2025-01-02 09:04,jedzenie,1,train
+727,kosmetyki: ibuprofen – rossmann.,Rossmann,139.91,2025-02-18 06:52,zdrowie_uroda,4,val
+288,obiad: pizza w Lidl,Lidl,46.34,2025-06-23 23:50,jedzenie,1,train
+983,subskrypcja netflix: planszówka.,Netflix,109.31,2025-04-05 18:53,rozrywka,6,test
+1444,abonament hbo max: telefon!,HBO Max,295.7,2025-05-28 18:38,uslugi_oplaty,9,train
+1178,zakup: spodnie w h&m.,H&M,74.03,2025-01-21 07:24,odziez_obuwie,7,train
+673,kosmetyki: witamina D – Super-Pharm 1l :),Super-Pharm,121.8,2025-04-20 01:15,zdrowie_uroda,4,train
+46,Kaufland – kefir 2 szt..,Kaufland,10.67,2025-04-19 01:43,napoje,0,train
+591,zatankowałem paliwo Pb95 na Amic.,Amic,139.13,2025-08-20 13:21,pojazdy_paliwo,3,train
+14,Biedronka – tonik 2 szt. :),Biedronka,4.06,2025-10-01 14:31,napoje,0,train
+180,Burger King – pierogi na wynos.,Burger King,39.97,2025-02-23 05:47,jedzenie,1,train
+1031,Helios – audiobook,Helios,147.29,2024-10-16 01:46,rozrywka,6,train
+1105,obuwie/odzież: pasek – 4F!,4F,161.3,2025-06-23 16:33,odziez_obuwie,7,train
+851,akcesoria: etui do telefonu z x-kom bez cukru.,x-kom,1327.64,2025-04-10 18:11,elektronika,5,train
+443,zakup ręczniki papierowe (sklep: auchan) :),Auchan,69.78,2024-11-05 14:20,dom_chemia,2,train
+510,adBlue samochodowy z Orlen Paczka,Orlen Paczka,158.62,2025-05-09 23:47,pojazdy_paliwo,3,train
+39,zakup cola w Lidl :),Lidl,2.32,2025-04-16 00:36,napoje,0,train
+31,Kaufland – cola.,Kaufland,7.94,2025-08-27 13:58,napoje,0,train
+387,chemia domowa: worki na śmieci – ikea.,IKEA,41.93,2024-12-02 19:09,dom_chemia,2,train
+695,kupiłem witamina D w Ziko Apteka!,Ziko Apteka,126.78,2025-07-12 15:53,zdrowie_uroda,4,val
+408,Biedronka – płyn do naczyń do domu :),Biedronka,15.55,2025-08-17 22:23,dom_chemia,2,test
+67,kupiłem cola w Żabka Nano premium,Żabka Nano,12.35,2024-12-18 13:05,napoje,0,train
+988,PlayStation Store – komiks 2 szt.,PlayStation Store,110.98,2024-10-17 21:01,rozrywka,6,train
+157,Żabka Cafe – sushi na wynos :),Żabka Cafe,14.71,2024-10-06 12:08,jedzenie,1,train
+709,apteka Ziko Apteka – pasta do zębów :),Ziko Apteka,42.44,2024-10-15 18:12,zdrowie_uroda,4,val
+1339,Polregio – opłata za bagaż :),Polregio,130.29,2025-08-01 11:18,transport_publiczny,8,train
+65,Carrefour – woda gazowana premium,Carrefour,12.11,2025-07-12 05:21,napoje,0,train
+1408,opłata: przechowalnia paczek (Canal+) (promocja)!,Canal+,338.86,2025-07-17 20:48,uslugi_oplaty,9,test
+1074,zakup: t-shirt w 4f!,4F,202.31,2025-09-16 18:38,odziez_obuwie,7,train
+720,apteka rossmann – żel pod prysznic bez cukru,Rossmann,98.06,2025-05-27 13:23,zdrowie_uroda,4,test
+24,kupiłem kawa mrożona w carrefour express 20l!,Carrefour Express,7.48,2025-05-14 00:12,napoje,0,train
+277,Max Premium Burgers – zestaw obiadowy na wynos :),Max Premium Burgers,26.98,2024-12-19 07:50,jedzenie,1,train
+280,kanapka pierogi w Żabka :),Żabka,36.27,2025-04-01 15:30,jedzenie,1,test
+571,zatankowałem płyn do spryskiwaczy na Inter Cars!,Inter Cars,346.41,2025-04-27 15:42,pojazdy_paliwo,3,test
+712,kosmetyki: krem do twarzy – Super-Pharm (promocja),Super-Pharm,60.35,2025-03-02 17:29,zdrowie_uroda,4,train
+1095,Cropp – spodnie!,Cropp,31.27,2024-10-05 20:29,odziez_obuwie,7,train
+908,kupiłem płyta CD w Netflix.,Netflix,84.31,2025-07-06 01:12,rozrywka,6,train
+891,"akcesoria: monitor 24"" z morele.net 20l!",Morele.net,409.45,2025-08-26 02:30,elektronika,5,train
+1316,transport: bilet dobowy – Uber duże.,Uber,14.37,2024-11-25 14:47,transport_publiczny,8,train
+241,kolacja kanapka kupiona w Papa John's,Papa John's,15.29,2025-05-08 06:35,jedzenie,1,train
+743,kosmetyki: krem do twarzy – Apteka Gemini x2 :),Apteka Gemini,27.21,2024-10-23 08:06,zdrowie_uroda,4,train
+89,kupiłem woda gazowana w Carrefour Online.,Carrefour Online,10.71,2025-07-13 04:01,napoje,0,train
+1113,obuwie/odzież: pasek – reserved x2,Reserved,279.88,2024-11-30 03:50,odziez_obuwie,7,test
+1237,bilet: bilet dobowy (uber) :),Uber,190.41,2025-06-04 18:05,transport_publiczny,8,train
+1481,usługa: kurier – Plus :),Plus,183.12,2025-03-19 00:04,uslugi_oplaty,9,test
+488,serwis/eksploatacja: wycieraczki – inter cars!,Inter Cars,259.71,2025-02-21 14:15,pojazdy_paliwo,3,test
+902,rozrywka: bilet do kina – Helios x2 :),Helios,63.93,2025-06-06 04:45,rozrywka,6,train
+1030,subskrypcja Storytel: gra wideo,Storytel,166.55,2025-06-12 15:10,rozrywka,6,train
+812,akcesoria: etui do telefonu z Media Markt,Media Markt,1064.01,2025-02-20 23:34,elektronika,5,train
+1279,przejazd mpk kraków: bilet jednorazowy!,MPK Kraków,212.57,2025-07-05 10:22,transport_publiczny,8,train
+763,"sprzęt: monitor 24"" (Apple Store) małe",Apple Store,1239.24,2024-10-11 05:55,elektronika,5,test
+652,suplement: plasterki (DOZ.pl) x2 :),DOZ.pl,145.36,2025-08-12 13:23,zdrowie_uroda,4,train
+942,Helios – bilet do kina :),Helios,85.56,2024-12-07 11:54,rozrywka,6,train
+1390,abonament orange: prąd,Orange,33.86,2025-06-17 14:45,uslugi_oplaty,9,train
+1141,obuwie/odzież: sukienka – house :),House,225.26,2025-08-19 07:29,odziez_obuwie,7,train
+937,bilet/abonament: gra wideo (multikino).,Multikino,103.38,2025-03-05 01:40,rozrywka,6,train
+820,kupiono ładowarka – Allegro.,Allegro,1365.21,2025-09-29 05:30,elektronika,5,train
+909,subskrypcja Helios: komiks,Helios,84.77,2025-09-11 06:31,rozrywka,6,train
+955,kupiłem abonament w PlayStation Store :),PlayStation Store,197.51,2024-10-10 10:41,rozrywka,6,train
+1000,rozrywka: bilet do kina – GOG bez cukru!,GOG,43.21,2025-03-30 09:55,rozrywka,6,train
+1363,rachunek za kurier – pgnig 2 szt..,PGNiG,66.54,2025-04-15 15:05,uslugi_oplaty,9,train
+270,kolacja pizza kupiona w KFC :),KFC,13.37,2025-08-19 02:52,jedzenie,1,train
+146,kupiłem kawa mrożona w Żabka Nano małe :),Żabka Nano,8.81,2025-03-15 04:40,napoje,0,test
+1335,bilet: bilet miesięczny (jakdojade)!,Jakdojade,174.55,2025-02-10 06:44,transport_publiczny,8,test
+1307,transport: przejazd – Polregio,Polregio,105.85,2025-08-12 17:32,transport_publiczny,8,train
+1411,abonament UPC: gaz małe!,UPC,66.08,2025-07-13 07:02,uslugi_oplaty,9,test
+36,kaufland – sok pomarańczowy :),Kaufland,9.29,2025-08-07 11:31,napoje,0,val
+789,"sprzęt: monitor 24"" (Neonet)!",Neonet,548.18,2025-08-15 02:55,elektronika,5,train
+305,żel do WC z Auchan x2 :),Auchan,46.63,2024-10-11 02:33,dom_chemia,2,val
+1199,zakup: bluza w H&M.,H&M,110.09,2025-03-21 23:40,odziez_obuwie,7,train
+1064,zakup: koszula w eobuwie.pl (promocja).,eobuwie.pl,185.14,2024-11-18 01:25,odziez_obuwie,7,test
+1401,opłata: internet (play) premium :),Play,198.7,2025-04-10 07:47,uslugi_oplaty,9,val
+1143,ubrania: sukienka (New Balance).,New Balance,195.95,2025-09-11 19:54,odziez_obuwie,7,test
+78,butelka sok pomarańczowy z żabka nano 2 szt. :),Żabka Nano,8.22,2025-04-12 09:24,napoje,0,train
+1440,opłata: telefon (inpost),inPost,359.38,2025-01-31 16:18,uslugi_oplaty,9,train
+898,kupiono mysz bezprzewodowa – Morele.net :),Morele.net,1218.45,2025-04-05 04:13,elektronika,5,test
+760,kupiono pendrive 64GB – Komputronik.,Komputronik,1356.19,2024-10-18 10:53,elektronika,5,test
+434,zakup papier toaletowy (sklep: drogeria natura) 2 szt.!,Drogeria Natura,54.23,2025-09-17 02:35,dom_chemia,2,train
+1242,transport: bilet jednorazowy – Polregio duże :),Polregio,119.24,2025-02-19 01:02,transport_publiczny,8,train
+1100,obuwie/odzież: t-shirt – 4f,4F,138.02,2025-03-03 01:31,odziez_obuwie,7,train
+1180,kupiłem spodnie w Zara premium!,Zara,514.12,2024-11-24 22:08,odziez_obuwie,7,train
+1333,bilet: bilet dobowy (Uber),Uber,285.7,2025-09-21 14:49,transport_publiczny,8,test
+55,butelka woda gazowana z lidl 2 szt. :),Lidl,10.15,2025-05-16 00:23,napoje,0,val
+100,zakup woda mineralna w Stokrotka,Stokrotka,13.36,2025-02-20 10:54,napoje,0,val
+1387,UPC – przechowalnia paczek małe :),UPC,166.12,2025-08-13 03:04,uslugi_oplaty,9,train
+985,rozrywka: ebook – Steam premium :),Steam,24.13,2025-05-26 06:03,rozrywka,6,train
+582,zatankowałem adBlue na Orlen,Orlen,291.83,2025-08-07 08:38,pojazdy_paliwo,3,train
+747,Ziko Apteka: płyn micelarny!,Ziko Apteka,87.55,2025-05-27 18:55,zdrowie_uroda,4,train
+391,zakup płyn do szyb (sklep: Rossmann) bez cukru :),Rossmann,64.02,2024-10-25 02:55,dom_chemia,2,val
+456,serwis/eksploatacja: myjnia automatyczna – inter cars.,Inter Cars,48.3,2024-12-09 23:06,pojazdy_paliwo,3,train
+1142,ubrania: spodnie (H&M) :),H&M,592.59,2025-01-07 09:11,odziez_obuwie,7,test
+1094,obuwie/odzież: koszula – Cropp.,Cropp,504.84,2025-07-14 04:14,odziez_obuwie,7,val
+1188,obuwie/odzież: sukienka – CCC x2,CCC,147.87,2025-01-01 20:25,odziez_obuwie,7,train
+281,kanapka zupa w Max Premium Burgers 1l.,Max Premium Burgers,16.65,2024-11-24 12:51,jedzenie,1,test
+1274,Koleje Mazowieckie – bilet dobowy.,Koleje Mazowieckie,219.36,2025-06-15 18:52,transport_publiczny,8,test
+12,zakup cola w Kaufland,Kaufland,3.99,2025-07-13 17:00,napoje,0,test
+1016,kupiłem audiobook w Spotify!,Spotify,17.77,2025-09-06 16:40,rozrywka,6,train
+1193,4f – bluza bez cukru!,4F,193.39,2024-12-24 08:20,odziez_obuwie,7,train
+1036,subskrypcja Empik: abonament,Empik,35.11,2025-08-22 06:18,rozrywka,6,test
+32,kupiłem kefir w netto 2 szt.!,Netto,14.13,2025-08-29 07:04,napoje,0,train
+1454,rachunek za hosting – Play :),Play,315.78,2025-08-04 16:52,uslugi_oplaty,9,train
+1,kupiłem napój izotoniczny w Lewiatan (promocja),Lewiatan,10.8,2024-12-28 11:50,napoje,0,train
+906,kupiłem płyta CD w steam :),Steam,22.15,2025-03-12 18:36,rozrywka,6,val
+110,wpadłem po woda mineralna do Żabka Nano.,Żabka Nano,12.08,2025-06-07 18:36,napoje,0,train
+632,sephora: maska do włosów 20l.,Sephora,29.73,2025-01-29 16:22,zdrowie_uroda,4,train
+80,lidl – kefir bez cukru :),Lidl,9.88,2024-11-21 06:38,napoje,0,train
+255,zamówiłem zupa przez Żabka Cafe,Żabka Cafe,57.15,2024-10-26 12:39,jedzenie,1,test
+1439,abonament Canal+: telewizja 2 szt.,Canal+,189.49,2025-02-20 22:50,uslugi_oplaty,9,train
+878,"kupiono monitor 24"" – komputronik.",Komputronik,1213.8,2025-03-25 08:02,elektronika,5,train
+1032,bilet/abonament: planszówka (Netflix) 2 szt.!,Netflix,120.52,2025-03-15 09:59,rozrywka,6,train
+1011,subskrypcja Storytel: bilet do kina x2 :),Storytel,57.07,2025-07-16 14:55,rozrywka,6,val
+815,akcesoria: mysz bezprzewodowa z RTV Euro AGD 1l :),RTV Euro AGD,1454.91,2025-09-30 06:34,elektronika,5,train
+293,kolacja burger kupiona w Auchan :),Auchan,17.66,2024-11-11 20:43,jedzenie,1,train
+1046,subskrypcja PlayStation Store: płyta CD!,PlayStation Store,162.41,2024-11-03 07:03,rozrywka,6,val
+1262,bilet: bilet dobowy (bolt).,Bolt,157.26,2025-05-27 22:58,transport_publiczny,8,train
+492,myjnia automatyczna samochodowy z Circle K małe,Circle K,227.87,2025-01-19 05:06,pojazdy_paliwo,3,test
+1447,rachunek za kurier – Canal+ małe!,Canal+,98.39,2024-11-05 18:22,uslugi_oplaty,9,train
+339,kupiłem płyn do naczyń w Castorama x2!,Castorama,67.98,2025-03-14 22:24,dom_chemia,2,val
+801,sprzęt: klawiatura (x-kom)!,x-kom,142.85,2025-02-08 09:57,elektronika,5,test
+938,subskrypcja Spotify: komiks,Spotify,87.67,2025-09-14 11:03,rozrywka,6,test
+1221,przejazd skm: bilet dobowy.,SKM,178.67,2024-11-22 10:41,transport_publiczny,8,train
+1070,4F – bluza!,4F,424.35,2024-12-20 14:18,odziez_obuwie,7,train
+1369,rachunek za przechowalnia paczek – UPC 20l!,UPC,353.53,2025-08-27 03:38,uslugi_oplaty,9,train
+423,ręczniki papierowe z leroy merlin!,Leroy Merlin,6.14,2025-04-04 17:36,dom_chemia,2,test
+684,apteka drogeria natura – płyn micelarny!,Drogeria Natura,159.24,2025-08-22 18:31,zdrowie_uroda,4,train
+371,Hebe – worki na śmieci do domu!,Hebe,13.7,2025-02-16 09:17,dom_chemia,2,train
+1399,rachunek za prąd – UPC.,UPC,306.36,2025-07-28 04:00,uslugi_oplaty,9,train
+26,zakup cola w Carrefour Drive :),Carrefour Drive,13.73,2025-07-11 02:27,napoje,0,train
+635,Drogeria Natura: żel pod prysznic.,Drogeria Natura,40.16,2024-10-12 18:40,zdrowie_uroda,4,test
+1093,kupiłem skarpety w New Balance (promocja) :),New Balance,150.12,2024-10-05 09:55,odziez_obuwie,7,train
+1332,Polregio – bilet dobowy premium,Polregio,181.07,2025-03-08 14:07,transport_publiczny,8,test
+517,adBlue samochodowy z moya!,Moya,240.42,2025-02-11 17:40,pojazdy_paliwo,3,val
+1086,ubrania: skarpety (New Balance),New Balance,597.29,2025-08-11 11:46,odziez_obuwie,7,train
+112,kupiłem woda gazowana w Auchan,Auchan,13.83,2025-04-18 15:01,napoje,0,train
+1353,abonament T-Mobile: prąd 1l :),T-Mobile,191.07,2025-01-02 13:07,uslugi_oplaty,9,train
+740,Super-Pharm: krem do twarzy.,Super-Pharm,81.07,2025-02-26 03:05,zdrowie_uroda,4,train
+1319,transport: bilet weekendowy – Uber.,Uber,173.28,2025-06-15 01:10,transport_publiczny,8,val
+439,chemia domowa: płyn do płukania – drogeria natura 2 szt..,Drogeria Natura,14.32,2024-12-08 06:27,dom_chemia,2,train
+612,Ziko Apteka: plasterki 2 szt..,Ziko Apteka,111.79,2025-09-08 10:26,zdrowie_uroda,4,train
+1089,obuwie/odzież: pasek – Answear :),Answear,19.45,2025-03-26 06:55,odziez_obuwie,7,train
+422,zakup żel do WC (sklep: Leroy Merlin) 1l :),Leroy Merlin,27.25,2024-11-19 18:57,dom_chemia,2,train
+219,zamówiłem pierogi przez Biedronka bez cukru!,Biedronka,29.16,2025-02-01 22:46,jedzenie,1,train
+1212,ZTM Poznań – bilet semestralny!,ZTM Poznań,170.92,2024-12-12 17:52,transport_publiczny,8,train
+86,Żabka Nano – herbata mrożona,Żabka Nano,9.77,2025-02-23 15:07,napoje,0,test
+231,zamówiłem wrap przez kfc!,KFC,37.78,2025-07-19 09:07,jedzenie,1,test
+1433,opłata: internet (Poczta Polska).,Poczta Polska,20.28,2025-06-10 16:13,uslugi_oplaty,9,test
+420,zakup żel do WC (sklep: pepco),Pepco,12.57,2025-03-06 12:52,dom_chemia,2,train
+831,"sprzęt: monitor 24"" (komputronik) bez cukru.",Komputronik,1383.72,2025-08-03 18:33,elektronika,5,val
+1049,bilet/abonament: bilet na koncert (spotify) bez cukru :),Spotify,56.07,2025-06-11 12:40,rozrywka,6,train
+913,kupiłem bilet do kina w empik.,Empik,137.36,2025-02-07 22:58,rozrywka,6,train
+1192,zakup: kurtka w New Balance bez cukru,New Balance,46.59,2025-03-06 15:48,odziez_obuwie,7,train
+925,rozrywka: bilet do kina – Spotify!,Spotify,105.65,2024-10-08 14:13,rozrywka,6,train
+1407,rachunek za gaz – Orange,Orange,322.1,2025-03-31 21:13,uslugi_oplaty,9,train
+245,obiad: pierogi w Auchan (promocja) :),Auchan,55.57,2024-12-20 01:01,jedzenie,1,val
+805,sprzęt: karta pamięci 128GB (samsung brand store) :),Samsung Brand Store,870.96,2024-12-24 12:10,elektronika,5,train
+534,Norauto – olej silnikowy do auta!,Norauto,107.77,2025-09-12 22:42,pojazdy_paliwo,3,train
+670,apteka DOZ.pl – płyn micelarny!,DOZ.pl,97.13,2024-11-16 17:14,zdrowie_uroda,4,test
+401,chemia domowa: tabletki do zmywarki – Pepco!,Pepco,27.93,2025-01-26 02:39,dom_chemia,2,train
+686,apteka gemini: krem do twarzy,Apteka Gemini,115.67,2025-06-21 10:06,zdrowie_uroda,4,test
+525,zatankowałem paliwo Pb95 na norauto 1l.,Norauto,173.89,2025-01-21 02:58,pojazdy_paliwo,3,train
+413,carrefour – płyn do płukania do domu!,Carrefour,12.64,2024-12-04 22:36,dom_chemia,2,train
+1309,podróż Bolt – bilet semestralny 2 szt.,Bolt,182.28,2025-02-14 22:04,transport_publiczny,8,train
+796,akcesoria: pendrive 64GB z Allegro :),Allegro,941.36,2025-05-21 03:29,elektronika,5,train
+1313,przejazd PKP Intercity: bilet semestralny,PKP Intercity,164.2,2025-07-04 05:05,transport_publiczny,8,train
+767,akcesoria: powerbank z samsung brand store!,Samsung Brand Store,599.34,2025-03-23 20:13,elektronika,5,train
+1234,transport: opłata za bagaż – Jakdojade,Jakdojade,284.91,2024-11-16 14:12,transport_publiczny,8,train
+1397,usługa: telefon – PGNiG!,PGNiG,59.07,2025-01-13 09:36,uslugi_oplaty,9,train
+16,zakup cola w Netto bez cukru,Netto,9.79,2025-01-26 14:20,napoje,0,train
+312,płyn do płukania z carrefour,Carrefour,12.6,2025-03-29 05:19,dom_chemia,2,test
+436,IKEA – papier toaletowy do domu.,IKEA,67.81,2025-09-06 13:40,dom_chemia,2,train
+814,zamówiłem słuchawki w x-kom 2 szt. :),x-kom,1146.52,2025-01-20 14:32,elektronika,5,train
+337,kupiłem proszek do prania w drogeria natura.,Drogeria Natura,32.02,2025-01-02 02:38,dom_chemia,2,train
+1494,rachunek za telefon – vectra 2 szt. :),Vectra,367.54,2025-08-07 17:15,uslugi_oplaty,9,train
+754,Media Markt – kabel USB-C x2 :),Media Markt,1346.71,2024-10-24 16:31,elektronika,5,train
+166,obiad: zupa w Żabka Cafe 1l :),Żabka Cafe,54.0,2025-09-20 01:24,jedzenie,1,train
+716,kupiłem ibuprofen w super-pharm 1l,Super-Pharm,88.13,2025-08-25 10:35,zdrowie_uroda,4,train
+1400,abonament Vectra: prąd :),Vectra,256.43,2025-06-24 09:27,uslugi_oplaty,9,train
+1007,bilet/abonament: bilet na koncert (empik) (promocja) :),Empik,90.0,2025-04-17 13:17,rozrywka,6,train
+471,myjnia automatyczna samochodowy z BP :),BP,18.75,2025-09-11 09:51,pojazdy_paliwo,3,train
+428,kupiłem płyn do płukania w drogeria natura.,Drogeria Natura,38.26,2025-03-21 00:49,dom_chemia,2,test
+74,wpadłem po energetyk do Carrefour.,Carrefour,7.53,2024-12-26 04:05,napoje,0,train
+1211,transport: opłata za bagaż – SKM :),SKM,249.73,2025-09-16 16:41,transport_publiczny,8,train
+83,butelka herbata mrożona z Żabka,Żabka,5.01,2024-10-07 04:43,napoje,0,test
+1144,zakup: sukienka w eobuwie.pl.,eobuwie.pl,183.72,2025-09-28 22:28,odziez_obuwie,7,train
+850,kupiono karta pamięci 128GB – komputronik bez cukru,Komputronik,461.45,2025-03-14 16:20,elektronika,5,train
+49,butelka woda gazowana z Stokrotka!,Stokrotka,10.57,2025-05-10 21:45,napoje,0,test
+1129,ubrania: sukienka (4f).,4F,267.41,2025-07-18 01:55,odziez_obuwie,7,test
+594,Norauto – płyn do spryskiwaczy do auta bez cukru :),Norauto,214.61,2024-10-12 07:48,pojazdy_paliwo,3,train
+1045,bilet/abonament: audiobook (storytel)!,Storytel,155.83,2025-04-06 03:56,rozrywka,6,train
+1301,przejazd skm: opłata za bagaż x2 :),SKM,166.3,2025-03-15 16:14,transport_publiczny,8,train
+1123,Deichmann – bluza!,Deichmann,400.8,2025-06-19 16:23,odziez_obuwie,7,train
+794,Media Markt – etui do telefonu :),Media Markt,996.37,2024-12-16 06:05,elektronika,5,train
+1171,ubrania: pasek (New Balance)!,New Balance,76.68,2025-07-05 14:30,odziez_obuwie,7,train
+655,suplement: ibuprofen (hebe) :),Hebe,31.27,2025-01-02 03:06,zdrowie_uroda,4,train
+1026,bilet/abonament: ebook (netflix),Netflix,177.04,2025-01-13 23:55,rozrywka,6,train
+282,Subway – burger na wynos,Subway,13.13,2025-06-11 21:40,jedzenie,1,train
+1350,Jakdojade – bilet miesięczny duże,Jakdojade,83.63,2025-01-02 14:53,transport_publiczny,8,train
+477,serwis/eksploatacja: płyn chłodniczy – norauto,Norauto,46.34,2024-10-31 09:30,pojazdy_paliwo,3,train
+449,Lidl – tabletki do zmywarki do domu 2 szt. :),Lidl,30.83,2024-11-15 02:00,dom_chemia,2,test
+1108,Zara – sukienka.,Zara,358.32,2025-05-05 18:35,odziez_obuwie,7,train
+87,kupiłem energetyk w netto,Netto,14.99,2024-10-24 05:51,napoje,0,train
+981,Empik Go – gra wideo,Empik Go,26.08,2025-07-31 22:08,rozrywka,6,test
+462,Lotos – olej silnikowy do auta :),Lotos,265.02,2025-07-19 03:02,pojazdy_paliwo,3,train
+1168,obuwie/odzież: bluza – answear :),Answear,235.27,2025-02-03 18:45,odziez_obuwie,7,train
+50,lewiatan – kefir!,Lewiatan,10.75,2025-06-10 08:18,napoje,0,train
+1464,opłata: internet (inpost) 2 szt. :),inPost,275.35,2024-10-04 18:08,uslugi_oplaty,9,test
+491,Inter Cars – paliwo Pb95 do auta.,Inter Cars,145.52,2025-05-15 06:49,pojazdy_paliwo,3,train
+466,serwis/eksploatacja: olej silnikowy – Orlen Paczka :),Orlen Paczka,367.98,2025-09-10 12:46,pojazdy_paliwo,3,train
+1197,zakup: t-shirt w Deichmann.,Deichmann,554.78,2025-05-21 20:14,odziez_obuwie,7,test
+237,auchan – pizza na wynos :),Auchan,35.5,2025-06-11 13:39,jedzenie,1,train
+326,chemia domowa: żel do WC – Pepco!,Pepco,29.53,2025-05-26 10:30,dom_chemia,2,train
+919,Cinema City – ebook!,Cinema City,147.56,2025-09-11 00:55,rozrywka,6,train
+425,kupiłem płyn do szyb w castorama!,Castorama,35.25,2025-06-27 16:06,dom_chemia,2,train
+184,zamówiłem zestaw obiadowy przez pyszne.pl bez cukru :),Pyszne.pl,55.5,2025-08-04 05:38,jedzenie,1,train
+318,chemia domowa: proszek do prania – Leroy Merlin duże.,Leroy Merlin,14.45,2024-12-16 01:04,dom_chemia,2,test
+1156,obuwie/odzież: czapka – Answear 2 szt.,Answear,210.09,2025-08-15 04:51,odziez_obuwie,7,train
+1294,bilet: bilet jednorazowy (Bolt) 20l!,Bolt,226.36,2025-02-20 18:58,transport_publiczny,8,train
+1075,ubrania: t-shirt (H&M)!,H&M,46.64,2025-09-21 17:00,odziez_obuwie,7,train
+128,butelka herbata mrożona z Carrefour Online :),Carrefour Online,2.96,2025-08-23 03:49,napoje,0,test
+1117,obuwie/odzież: pasek – eobuwie.pl,eobuwie.pl,508.2,2024-11-21 11:26,odziez_obuwie,7,val
+821,zamówiłem karta pamięci 128GB w Mi Store!,Mi Store,1333.06,2024-11-17 18:46,elektronika,5,train
+1009,kupiłem gra wideo w Empik Go :),Empik Go,105.35,2025-03-18 10:20,rozrywka,6,train
+143,butelka woda gazowana z żabka!,Żabka,8.5,2024-10-26 03:23,napoje,0,val
+704,kosmetyki: krem do twarzy – Hebe duże.,Hebe,195.68,2024-12-20 12:14,zdrowie_uroda,4,test
+846,zamówiłem ładowarka w Media Markt bez cukru,Media Markt,380.78,2024-12-22 17:37,elektronika,5,test
+1238,bilet: bilet weekendowy (FlixBus).,FlixBus,201.39,2025-01-25 18:02,transport_publiczny,8,test
+693,Hebe: maska do włosów :),Hebe,121.92,2024-10-11 21:34,zdrowie_uroda,4,val
+732,rossmann: płyn micelarny,Rossmann,56.13,2025-01-22 06:47,zdrowie_uroda,4,train
+738,suplement: płyn micelarny (Sephora)!,Sephora,105.28,2025-03-17 05:56,zdrowie_uroda,4,train
+189,zamówiłem sałatka przez Żabka Cafe :),Żabka Cafe,35.34,2025-03-07 20:23,jedzenie,1,train
+1298,transport: przejazd – uber!,Uber,41.58,2025-04-16 13:22,transport_publiczny,8,train
+335,płyn do płukania z ikea :),IKEA,48.4,2025-07-29 07:09,dom_chemia,2,val
+1071,obuwie/odzież: bluza – cropp,Cropp,145.49,2025-02-08 17:22,odziez_obuwie,7,train
+210,kolacja wrap kupiona w auchan,Auchan,37.77,2024-10-10 11:15,jedzenie,1,train
+311,biedronka – żel do WC do domu 20l,Biedronka,6.52,2025-04-11 10:32,dom_chemia,2,train
+287,obiad: pizza w Max Premium Burgers.,Max Premium Burgers,37.11,2025-02-09 06:36,jedzenie,1,train
+140,kupiłem woda mineralna w netto :),Netto,9.89,2025-03-05 06:14,napoje,0,train
+131,butelka cola z Carrefour Online duże :),Carrefour Online,7.18,2025-08-16 04:00,napoje,0,train
+1018,spotify – audiobook bez cukru!,Spotify,72.93,2025-03-31 14:38,rozrywka,6,test
+271,kanapka wrap w KFC,KFC,23.18,2025-03-19 11:41,jedzenie,1,train
+115,wpadłem po herbata mrożona do Lewiatan,Lewiatan,5.44,2025-08-01 00:04,napoje,0,train
+1048,steam – ebook.,Steam,116.09,2025-07-27 11:24,rozrywka,6,test
+81,butelka herbata mrożona z Carrefour Market premium :),Carrefour Market,5.97,2024-11-20 12:48,napoje,0,train
+1157,4f – sukienka,4F,425.42,2025-01-12 09:52,odziez_obuwie,7,train
+580,serwis/eksploatacja: olej silnikowy – Orlen,Orlen,227.5,2025-01-11 18:24,pojazdy_paliwo,3,test
+71,netto – herbata mrożona!,Netto,8.34,2025-04-05 06:06,napoje,0,train
+1167,kupiłem spodnie w Nike.,Nike,283.8,2025-07-24 05:37,odziez_obuwie,7,train
+365,kupiłem papier toaletowy w lidl :),Lidl,15.83,2025-04-02 14:00,dom_chemia,2,train
+811,sprzęt: powerbank (rtv euro agd) bez cukru!,RTV Euro AGD,737.25,2025-04-12 02:38,elektronika,5,train
+664,apteka Hebe – krem do twarzy!,Hebe,69.75,2025-06-16 12:50,zdrowie_uroda,4,train
+1337,flixbus – przejazd małe :),FlixBus,259.06,2025-08-28 01:11,transport_publiczny,8,train
+53,butelka tonik z żabka nano x2 :),Żabka Nano,3.73,2025-02-07 16:54,napoje,0,train
+1127,kupiłem skarpety w answear.,Answear,571.62,2024-12-11 18:21,odziez_obuwie,7,train
+769,sprzęt: kabel USB-C (x-kom)!,x-kom,147.26,2025-03-29 08:51,elektronika,5,train
+646,kosmetyki: witamina D – doz.pl 20l.,DOZ.pl,50.13,2025-05-11 06:15,zdrowie_uroda,4,train
+1349,bilet: przejazd (MPK Kraków),MPK Kraków,252.47,2025-01-08 06:40,transport_publiczny,8,train
+756,zamówiłem słuchawki w Apple Store.,Apple Store,503.99,2024-12-07 15:03,elektronika,5,train
+978,Netflix – gra wideo!,Netflix,87.01,2024-10-10 14:02,rozrywka,6,train
+1132,new balance – kurtka.,New Balance,154.68,2025-01-04 11:10,odziez_obuwie,7,val
+1266,podróż PKP Intercity – opłata za bagaż premium :),PKP Intercity,280.49,2024-12-19 20:46,transport_publiczny,8,train
+108,Lewiatan – herbata mrożona małe :),Lewiatan,3.39,2025-03-21 20:05,napoje,0,train
+1422,usługa: hosting – PGNiG,PGNiG,145.45,2025-02-19 23:51,uslugi_oplaty,9,train
+35,Kaufland – cola,Kaufland,10.25,2025-05-15 13:27,napoje,0,train
+662,apteka cefarm – plasterki 2 szt.,Cefarm,95.59,2025-07-07 20:23,zdrowie_uroda,4,train
+1491,abonament Play: przechowalnia paczek.,Play,279.09,2025-05-29 10:45,uslugi_oplaty,9,train
+334,kupiłem płyn do naczyń w Hebe.,Hebe,35.34,2025-08-20 20:21,dom_chemia,2,train
+584,kupiłem paliwo ON w Norauto!,Norauto,290.17,2025-08-01 12:20,pojazdy_paliwo,3,train
+929,bilet/abonament: bilet do kina (Netflix) 1l!,Netflix,112.47,2024-10-28 06:36,rozrywka,6,train
+1324,transport: bilet dobowy – FlixBus.,FlixBus,122.67,2024-10-29 20:22,transport_publiczny,8,test
+1229,transport: bilet jednorazowy – ZTM Poznań!,ZTM Poznań,4.98,2025-09-20 03:14,transport_publiczny,8,train
+934,bilet/abonament: komiks (PlayStation Store) :),PlayStation Store,154.46,2025-01-30 13:39,rozrywka,6,test
+561,amic – płyn do spryskiwaczy do auta premium!,Amic,348.81,2025-05-09 14:06,pojazdy_paliwo,3,train
+221,zamówiłem pizza przez Żabka Cafe :),Żabka Cafe,17.69,2025-05-08 13:27,jedzenie,1,test
+1436,usługa: hosting – Veolia.,Veolia,323.34,2025-05-22 01:04,uslugi_oplaty,9,val
+910,rozrywka: audiobook – helios!,Helios,182.66,2025-03-06 21:20,rozrywka,6,val
+322,zakup proszek do prania (sklep: Carrefour)!,Carrefour,9.71,2025-08-20 01:20,dom_chemia,2,train
+1138,zakup: czapka w ccc x2,CCC,193.19,2025-04-14 23:56,odziez_obuwie,7,test
+783,kupiono klawiatura – Samsung Brand Store premium!,Samsung Brand Store,633.38,2025-08-25 06:38,elektronika,5,train
+915,bilet/abonament: abonament (empik) :),Empik,42.01,2024-10-25 13:44,rozrywka,6,train
+303,kupiłem płyn do płukania w leroy merlin!,Leroy Merlin,54.73,2024-10-22 01:56,dom_chemia,2,train
+1357,rachunek za przechowalnia paczek – Poczta Polska bez cukru!,Poczta Polska,143.05,2024-10-20 20:55,uslugi_oplaty,9,train
+755,zamówiłem ładowarka w rtv euro agd,RTV Euro AGD,790.11,2024-12-09 22:11,elektronika,5,test
+162,kolacja zestaw obiadowy kupiona w Subway :),Subway,20.17,2025-06-03 04:36,jedzenie,1,train
+864,RTV Euro AGD – karta pamięci 128GB małe,RTV Euro AGD,1376.74,2025-06-25 09:06,elektronika,5,train
+60,Żabka – herbata mrożona!,Żabka,12.93,2025-07-29 18:53,napoje,0,test
+52,butelka herbata mrożona z Żabka Nano,Żabka Nano,12.12,2025-06-13 08:36,napoje,0,train
+607,kupiłem plasterki w Sephora.,Sephora,156.9,2025-07-22 10:35,zdrowie_uroda,4,train
+296,kolacja pierogi kupiona w sphinx!,Sphinx,23.19,2025-05-16 06:53,jedzenie,1,train
+419,tabletki do zmywarki z Biedronka 20l :),Biedronka,57.28,2025-02-16 11:33,dom_chemia,2,train
+535,kupiłem adBlue w Norauto!,Norauto,222.01,2025-04-20 14:58,pojazdy_paliwo,3,train
+611,apteka Ziko Apteka – ibuprofen,Ziko Apteka,47.66,2025-04-06 21:07,zdrowie_uroda,4,train
+23,butelka napój izotoniczny z Biedronka,Biedronka,10.75,2024-11-07 11:24,napoje,0,train
+867,sprzęt: karta pamięci 128GB (Samsung Brand Store),Samsung Brand Store,142.02,2025-09-02 13:03,elektronika,5,train
+771,akcesoria: klawiatura z komputronik!,Komputronik,655.49,2025-06-19 19:14,elektronika,5,val
+509,zatankowałem płyn chłodniczy na Orlen Paczka!,Orlen Paczka,391.96,2025-05-11 03:07,pojazdy_paliwo,3,train
+579,serwis/eksploatacja: płyn chłodniczy – Lotos,Lotos,213.05,2025-02-13 23:35,pojazdy_paliwo,3,test
+1033,kupiłem komiks w multikino :),Multikino,44.49,2025-07-01 09:15,rozrywka,6,train
+1073,kupiłem skarpety w H&M duże :),H&M,139.39,2025-02-02 11:10,odziez_obuwie,7,train
+400,zakup płyn do szyb (sklep: Biedronka) bez cukru.,Biedronka,16.69,2025-09-10 05:09,dom_chemia,2,train
+125,zakup woda mineralna w carrefour online!,Carrefour Online,9.66,2025-09-25 09:11,napoje,0,train
+606,apteka Ziko Apteka – plasterki 1l,Ziko Apteka,93.2,2025-09-20 22:30,zdrowie_uroda,4,train
+247,zamówiłem zestaw obiadowy przez papa john's,Papa John's,53.43,2025-06-28 19:41,jedzenie,1,train
+1420,inPost – woda :),inPost,228.66,2024-12-18 01:49,uslugi_oplaty,9,train
+410,zakup papier toaletowy (sklep: Rossmann) x2,Rossmann,60.48,2025-09-10 13:33,dom_chemia,2,train
+1099,ubrania: bluza (House) 20l.,House,548.94,2025-06-19 02:21,odziez_obuwie,7,train
+644,ziko apteka: krem do twarzy premium :),Ziko Apteka,96.53,2024-10-22 15:12,zdrowie_uroda,4,test
+993,subskrypcja GOG: komiks bez cukru!,GOG,134.94,2025-07-22 01:51,rozrywka,6,train
+656,apteka Ziko Apteka – żel pod prysznic,Ziko Apteka,78.15,2025-04-12 11:34,zdrowie_uroda,4,train
+559,orlen paczka – płyn chłodniczy do auta.,Orlen Paczka,145.84,2025-04-22 02:49,pojazdy_paliwo,3,train
+300,obiad: zestaw obiadowy w KFC.,KFC,52.77,2024-11-24 18:00,jedzenie,1,train
+1151,kupiłem buty sportowe w adidas!,Adidas,191.12,2025-08-21 04:51,odziez_obuwie,7,train
+989,Cinema City – bilet na koncert 2 szt.!,Cinema City,175.08,2025-06-10 06:27,rozrywka,6,train
+730,apteka DOZ.pl – plasterki 1l :),DOZ.pl,31.57,2025-02-27 14:56,zdrowie_uroda,4,train
+671,kupiłem witamina D w ziko apteka 20l :),Ziko Apteka,41.85,2024-10-25 13:24,zdrowie_uroda,4,train
+7,butelka napój izotoniczny z carrefour.,Carrefour,4.11,2025-04-05 07:45,napoje,0,train
+458,serwis/eksploatacja: wycieraczki – orlen paczka.,Orlen Paczka,383.88,2025-07-09 14:07,pojazdy_paliwo,3,train
+506,płyn do spryskiwaczy samochodowy z Orlen.,Orlen,316.28,2025-05-03 05:52,pojazdy_paliwo,3,val
+971,subskrypcja Empik: audiobook :),Empik,142.23,2025-05-07 10:14,rozrywka,6,train
+121,wpadłem po kawa mrożona do Lewiatan,Lewiatan,7.18,2025-06-28 10:33,napoje,0,test
+746,suplement: ibuprofen (Douglas) bez cukru :),Douglas,90.0,2025-04-09 11:46,zdrowie_uroda,4,train
+294,kanapka pizza w żabka cafe (promocja).,Żabka Cafe,51.78,2024-11-20 12:32,jedzenie,1,test
+566,serwis/eksploatacja: myjnia automatyczna – Amic bez cukru :),Amic,228.67,2024-10-04 14:25,pojazdy_paliwo,3,train
+396,zakup płyn do płukania (sklep: Pepco) x2 :),Pepco,27.29,2025-07-05 03:47,dom_chemia,2,test
+798,sprzęt: kabel USB-C (media markt) 20l :),Media Markt,1042.33,2024-10-31 14:49,elektronika,5,train
+921,kupiłem bilet na koncert w cinema city.,Cinema City,12.28,2025-06-17 00:13,rozrywka,6,train
+1304,bilet: bilet dobowy (Uber) :),Uber,274.63,2024-11-07 07:19,transport_publiczny,8,train
+545,Inter Cars – ładowanie auta do auta :),Inter Cars,283.99,2025-02-27 11:17,pojazdy_paliwo,3,train
+948,empik go – gra wideo.,Empik Go,22.21,2025-09-17 20:12,rozrywka,6,train
+1006,rozrywka: gra wideo – PlayStation Store 20l :),PlayStation Store,40.75,2025-04-04 15:00,rozrywka,6,train
+1084,obuwie/odzież: pasek – 4F :),4F,321.05,2025-04-15 10:28,odziez_obuwie,7,train
+1460,usługa: woda – orange,Orange,331.26,2024-10-18 00:40,uslugi_oplaty,9,train
+1418,rachunek za telefon – Veolia.,Veolia,259.7,2025-04-18 00:45,uslugi_oplaty,9,train
+304,papier toaletowy z Drogeria Natura x2 :),Drogeria Natura,39.0,2025-05-13 15:28,dom_chemia,2,train
+787,akcesoria: pendrive 64GB z Media Markt :),Media Markt,152.44,2025-05-26 09:12,elektronika,5,train
+196,Subway – zupa na wynos 1l :),Subway,23.47,2025-08-26 16:24,jedzenie,1,train
+1047,subskrypcja PlayStation Store: planszówka!,PlayStation Store,83.08,2024-12-09 16:01,rozrywka,6,test
+1366,rachunek za internet – Vectra!,Vectra,321.02,2024-11-20 21:59,uslugi_oplaty,9,val
+40,lewiatan – cola :),Lewiatan,13.34,2025-02-05 07:15,napoje,0,train
+963,kupiłem bilet do kina w gog :),GOG,196.17,2025-04-23 02:36,rozrywka,6,train
+1154,obuwie/odzież: t-shirt – nike 2 szt.!,Nike,354.49,2025-03-26 09:48,odziez_obuwie,7,train
+1001,subskrypcja Spotify: bilet do kina x2.,Spotify,183.67,2025-05-28 20:33,rozrywka,6,train
+511,kupiłem płyn do spryskiwaczy w Shell :),Shell,341.07,2025-08-28 12:17,pojazdy_paliwo,3,train
+1482,usługa: telewizja – vectra!,Vectra,94.61,2025-06-27 20:15,uslugi_oplaty,9,test
+1249,przejazd Jakdojade: bilet jednorazowy :),Jakdojade,197.62,2025-07-27 14:31,transport_publiczny,8,val
+1334,transport: bilet semestralny – Bolt (promocja) :),Bolt,112.61,2025-06-03 08:57,transport_publiczny,8,train
+469,Norauto – płyn chłodniczy do auta (promocja)!,Norauto,40.06,2024-11-08 06:14,pojazdy_paliwo,3,train
+1173,ubrania: buty sportowe (reserved)!,Reserved,593.49,2024-12-13 21:15,odziez_obuwie,7,train
+660,Drogeria Natura: witamina D x2!,Drogeria Natura,162.96,2024-10-26 21:58,zdrowie_uroda,4,test
+261,zamówiłem kanapka przez Subway :),Subway,10.92,2025-09-28 16:17,jedzenie,1,train
+399,zakup płyn do szyb (sklep: IKEA)!,IKEA,7.15,2025-09-30 17:41,dom_chemia,2,train
+679,Cefarm: szampon premium!,Cefarm,183.44,2025-10-01 01:25,zdrowie_uroda,4,train
+1183,obuwie/odzież: kurtka – reserved,Reserved,217.32,2025-08-28 00:49,odziez_obuwie,7,train
+698,kupiłem płyn micelarny w Rossmann :),Rossmann,186.77,2025-07-20 23:28,zdrowie_uroda,4,train
+1137,4F – koszula x2,4F,494.07,2024-12-16 17:09,odziez_obuwie,7,train
+575,serwis/eksploatacja: płyn chłodniczy – lotos.,Lotos,41.0,2025-02-01 09:55,pojazdy_paliwo,3,val
+976,kupiłem płyta CD w empik go x2 :),Empik Go,131.87,2025-01-16 07:26,rozrywka,6,train
+641,apteka ziko apteka – ibuprofen.,Ziko Apteka,99.44,2025-01-04 07:03,zdrowie_uroda,4,val
+479,zatankowałem ładowanie auta na Inter Cars :),Inter Cars,146.7,2024-10-11 20:21,pojazdy_paliwo,3,test
+669,apteka Rossmann – maska do włosów.,Rossmann,88.41,2024-12-22 07:15,zdrowie_uroda,4,train
+429,papier toaletowy z Biedronka :),Biedronka,57.51,2025-07-25 00:49,dom_chemia,2,train
+505,zatankowałem wycieraczki na BP!,BP,66.88,2025-07-18 22:36,pojazdy_paliwo,3,train
+855,sprzęt: powerbank (RTV Euro AGD)!,RTV Euro AGD,1261.13,2024-10-12 14:20,elektronika,5,train
+758,Mi Store – powerbank!,Mi Store,1445.52,2025-07-21 02:57,elektronika,5,train
+916,subskrypcja Netflix: gra wideo!,Netflix,93.99,2025-09-08 17:36,rozrywka,6,train
+37,wpadłem po sok pomarańczowy do żabka nano!,Żabka Nano,7.59,2025-09-12 05:04,napoje,0,train
+130,wpadłem po tonik do Stokrotka,Stokrotka,13.09,2024-11-03 20:41,napoje,0,val
+970,kupiłem audiobook w Steam bez cukru :),Steam,28.49,2025-04-20 19:32,rozrywka,6,test
+1158,kupiłem pasek w eobuwie.pl!,eobuwie.pl,191.02,2025-04-26 14:28,odziez_obuwie,7,train
+757,zamówiłem ładowarka w komputronik 2 szt. :),Komputronik,621.44,2024-12-06 12:56,elektronika,5,val
+263,zamówiłem kanapka przez Pyszne.pl bez cukru,Pyszne.pl,17.33,2025-04-25 14:14,jedzenie,1,val
+1486,abonament Play: woda!,Play,68.77,2025-04-24 00:12,uslugi_oplaty,9,train
+1477,PGE – telefon :),PGE,120.16,2024-11-22 01:59,uslugi_oplaty,9,train
+578,zatankowałem myjnia automatyczna na Amic :),Amic,290.88,2025-03-15 18:40,pojazdy_paliwo,3,train
+1446,usługa: kurier – Canal+.,Canal+,81.37,2025-04-27 03:16,uslugi_oplaty,9,train
+266,kanapka sushi w KFC :),KFC,58.38,2025-04-19 13:47,jedzenie,1,train
+1227,Uber – bilet miesięczny 2 szt..,Uber,147.53,2025-06-11 09:09,transport_publiczny,8,train
+1465,usługa: woda – Plus :),Plus,157.08,2025-06-27 23:11,uslugi_oplaty,9,train
+1253,przejazd Polregio: bilet weekendowy!,Polregio,116.58,2025-01-21 15:02,transport_publiczny,8,train
+879,akcesoria: kabel USB-C z x-kom,x-kom,226.47,2025-02-20 07:47,elektronika,5,test
+1267,Bolt – bilet dobowy 1l.,Bolt,55.96,2024-12-19 11:19,transport_publiczny,8,train
+637,Douglas: witamina D x2.,Douglas,56.39,2024-11-22 06:10,zdrowie_uroda,4,train
+694,kosmetyki: pasta do zębów – Sephora 2 szt.!,Sephora,159.54,2025-06-08 23:04,zdrowie_uroda,4,train
+1320,transport: bilet miesięczny – ZTM Poznań!,ZTM Poznań,204.43,2025-05-17 14:01,transport_publiczny,8,val
+631,kupiłem szampon w Drogeria Natura 20l!,Drogeria Natura,144.73,2025-05-19 00:28,zdrowie_uroda,4,train
+27,butelka energetyk z carrefour express :),Carrefour Express,4.01,2025-05-05 08:24,napoje,0,train
+1005,cinema city – płyta CD!,Cinema City,99.43,2025-03-26 05:04,rozrywka,6,train
+853,kupiono kabel USB-C – x-kom!,x-kom,628.55,2024-10-11 15:56,elektronika,5,train
+444,ręczniki papierowe z leroy merlin!,Leroy Merlin,67.37,2024-10-19 04:03,dom_chemia,2,train
+1013,rozrywka: abonament – Storytel premium!,Storytel,53.58,2025-07-28 02:25,rozrywka,6,train
+1063,kupiłem spodnie w Cropp!,Cropp,464.76,2025-07-12 21:54,odziez_obuwie,7,val
+482,zatankowałem paliwo ON na Amic.,Amic,343.44,2025-02-28 20:04,pojazdy_paliwo,3,train
+290,kolacja zestaw obiadowy kupiona w biedronka :),Biedronka,35.44,2024-11-10 03:49,jedzenie,1,train
+593,kupiłem paliwo ON w Orlen,Orlen,305.79,2024-12-26 12:09,pojazdy_paliwo,3,train
+1245,podróż ztm warszawa – opłata za bagaż.,ZTM Warszawa,230.75,2024-12-24 11:46,transport_publiczny,8,test
+977,kupiłem płyta CD w GOG premium!,GOG,82.95,2024-11-06 16:00,rozrywka,6,val
+663,kosmetyki: ibuprofen – DOZ.pl,DOZ.pl,162.46,2025-02-27 03:36,zdrowie_uroda,4,val
+138,zakup napój izotoniczny w Carrefour Express,Carrefour Express,11.7,2025-06-15 02:01,napoje,0,train
+218,kanapka wrap w kfc bez cukru!,KFC,41.17,2025-09-07 11:01,jedzenie,1,train
+724,apteka Sephora – witamina D :),Sephora,78.36,2024-12-06 08:59,zdrowie_uroda,4,test
+123,zakup kefir w freshmarket!,Freshmarket,9.62,2025-06-06 03:38,napoje,0,train
+999,subskrypcja Storytel: bilet do kina!,Storytel,198.9,2024-10-29 21:44,rozrywka,6,train
+328,Drogeria Natura – płyn do płukania do domu :),Drogeria Natura,20.37,2025-05-29 00:29,dom_chemia,2,test
+892,kupiono pendrive 64GB – RTV Euro AGD.,RTV Euro AGD,1391.01,2025-08-14 11:23,elektronika,5,train
+1455,opłata: telewizja (T-Mobile) 20l!,T-Mobile,319.68,2025-09-12 03:24,uslugi_oplaty,9,train
+1023,Cinema City – komiks,Cinema City,41.72,2025-05-15 16:19,rozrywka,6,train
+1243,przejazd PKP Intercity: bilet jednorazowy.,PKP Intercity,135.95,2025-06-11 19:31,transport_publiczny,8,train
+997,cinema city – ebook 2 szt. :),Cinema City,163.59,2025-09-28 00:44,rozrywka,6,train
+1364,usługa: telewizja – Canal+ :),Canal+,12.21,2025-03-11 13:01,uslugi_oplaty,9,train
+1417,rachunek za hosting – pgnig :),PGNiG,336.32,2025-02-24 01:24,uslugi_oplaty,9,train
+569,serwis/eksploatacja: paliwo Pb95 – AutoZone PL duże :),AutoZone PL,266.2,2025-08-19 15:03,pojazdy_paliwo,3,train
+1126,zakup: buty sportowe w new balance duże :),New Balance,585.41,2024-11-19 22:15,odziez_obuwie,7,train
+622,suplement: ibuprofen (hebe) :),Hebe,70.86,2024-11-06 17:24,zdrowie_uroda,4,train
+325,Lidl – proszek do prania do domu,Lidl,22.83,2024-12-11 18:23,dom_chemia,2,train
+804,"kupiono monitor 24"" – Allegro.",Allegro,69.97,2025-03-12 22:55,elektronika,5,train
+1019,rozrywka: planszówka – GOG!,GOG,121.02,2025-08-20 11:19,rozrywka,6,train
+45,kupiłem herbata mrożona w Żabka Nano!,Żabka Nano,6.73,2025-08-28 16:29,napoje,0,train
+406,chemia domowa: tabletki do zmywarki – hebe x2 :),Hebe,18.71,2025-06-23 05:34,dom_chemia,2,train
+691,apteka cefarm – płyn micelarny!,Cefarm,98.99,2025-03-01 23:40,zdrowie_uroda,4,train
+555,zatankowałem płyn chłodniczy na Inter Cars!,Inter Cars,29.7,2025-03-15 23:39,pojazdy_paliwo,3,train
+307,chemia domowa: płyn do płukania – IKEA,IKEA,8.94,2024-11-17 00:26,dom_chemia,2,val
+968,bilet/abonament: ebook (Storytel) (promocja) :),Storytel,148.21,2025-05-02 16:29,rozrywka,6,val
+802,allegro – kabel USB-C 20l :),Allegro,715.16,2025-02-14 20:12,elektronika,5,train
+34,zakup napój izotoniczny w lewiatan!,Lewiatan,5.54,2024-11-28 07:42,napoje,0,val
+195,Subway – wrap na wynos :),Subway,40.14,2025-09-17 22:31,jedzenie,1,train
+445,zakup worki na śmieci (sklep: Hebe) bez cukru.,Hebe,38.92,2025-01-15 23:56,dom_chemia,2,train
+377,zakup żel do WC (sklep: Rossmann) 2 szt..,Rossmann,23.94,2025-01-24 15:44,dom_chemia,2,train
+1215,Koleje Mazowieckie – przejazd :),Koleje Mazowieckie,110.48,2025-04-05 20:55,transport_publiczny,8,train
+310,Leroy Merlin – płyn do płukania do domu 1l :),Leroy Merlin,47.95,2024-10-08 11:27,dom_chemia,2,train
+354,chemia domowa: proszek do prania – Drogeria Natura.,Drogeria Natura,51.09,2024-10-29 01:50,dom_chemia,2,train
+890,zamówiłem powerbank w Mi Store.,Mi Store,647.76,2025-02-06 01:01,elektronika,5,train
+29,zakup napój izotoniczny w carrefour market 1l :),Carrefour Market,3.56,2024-12-16 06:50,napoje,0,test
+749,suplement: odżywka (Rossmann) :),Rossmann,187.45,2024-11-17 12:54,zdrowie_uroda,4,train
+819,x-kom – ładowarka (promocja),x-kom,1466.93,2024-10-29 22:09,elektronika,5,train
+306,tabletki do zmywarki z hebe!,Hebe,37.66,2025-04-21 05:06,dom_chemia,2,val
+1295,podróż Uber – bilet weekendowy!,Uber,78.01,2025-03-25 19:06,transport_publiczny,8,train
+782,akcesoria: słuchawki z x-kom!,x-kom,1254.91,2025-01-16 05:51,elektronika,5,train
+649,apteka Ziko Apteka – pasta do zębów.,Ziko Apteka,155.72,2024-10-13 16:38,zdrowie_uroda,4,train
+286,carrefour – pierogi na wynos x2,Carrefour,52.16,2024-11-06 10:44,jedzenie,1,val
+51,zakup woda mineralna w Żabka,Żabka,7.92,2024-11-14 20:15,napoje,0,train
+860,kupiono pendrive 64GB – x-kom.,x-kom,299.9,2024-10-21 13:43,elektronika,5,train
+790,"sprzęt: monitor 24"" (Komputronik) :)",Komputronik,148.98,2025-03-01 02:48,elektronika,5,train
+291,kolacja wrap kupiona w Lidl 20l!,Lidl,50.31,2024-10-07 04:29,jedzenie,1,test
+313,kupiłem płyn do płukania w carrefour!,Carrefour,34.17,2025-06-15 17:40,dom_chemia,2,test
+927,bilet/abonament: audiobook (xbox)!,Xbox,185.45,2024-11-30 23:40,rozrywka,6,test
+952,subskrypcja Cinema City: bilet do kina!,Cinema City,14.88,2025-08-01 22:10,rozrywka,6,train
+950,kupiłem planszówka w GOG.,GOG,124.83,2025-04-14 02:44,rozrywka,6,train
+826,sprzęt: kabel USB-C (Samsung Brand Store) premium!,Samsung Brand Store,535.25,2025-05-10 16:37,elektronika,5,val
+665,apteka super-pharm – krem do twarzy małe!,Super-Pharm,141.69,2024-12-24 08:59,zdrowie_uroda,4,train
+946,bilet/abonament: gra wideo (spotify) x2 :),Spotify,117.75,2025-06-17 09:15,rozrywka,6,train
+953,kupiłem ebook w Storytel :),Storytel,107.83,2024-10-30 08:27,rozrywka,6,train
+840,"Samsung Brand Store – monitor 24"" :)",Samsung Brand Store,889.51,2025-01-25 14:06,elektronika,5,train
+723,kupiłem maska do włosów w Sephora premium,Sephora,109.54,2025-06-27 05:17,zdrowie_uroda,4,train
+88,butelka sok pomarańczowy z Żabka.,Żabka,4.36,2024-12-08 00:47,napoje,0,train
+350,kupiłem płyn do naczyń w IKEA :),IKEA,28.71,2025-07-07 09:12,dom_chemia,2,train
+1203,podróż ZTM Warszawa – bilet miesięczny :),ZTM Warszawa,20.4,2025-08-24 05:30,transport_publiczny,8,train
+468,serwis/eksploatacja: paliwo ON – orlen paczka!,Orlen Paczka,211.38,2025-04-06 02:56,pojazdy_paliwo,3,train
+390,Auchan – płyn do płukania do domu.,Auchan,64.04,2025-03-10 01:40,dom_chemia,2,train
+1119,zakup: sukienka w Answear,Answear,166.92,2025-09-11 11:24,odziez_obuwie,7,train
+642,hebe: pasta do zębów,Hebe,63.45,2025-02-16 01:44,zdrowie_uroda,4,train
+1002,kupiłem audiobook w Cinema City :),Cinema City,51.32,2025-04-29 17:55,rozrywka,6,train
+615,apteka DOZ.pl – pasta do zębów :),DOZ.pl,98.34,2025-06-11 09:32,zdrowie_uroda,4,train
+1024,rozrywka: bilet do kina – netflix!,Netflix,150.74,2025-03-13 22:44,rozrywka,6,train
+759,Morele.net – pendrive 64GB,Morele.net,1264.59,2024-10-29 12:43,elektronika,5,train
+984,Steam – ebook!,Steam,36.92,2025-06-15 09:49,rozrywka,6,train
+734,Drogeria Natura: plasterki x2 :),Drogeria Natura,160.2,2025-06-22 04:45,zdrowie_uroda,4,train
+924,kupiłem gra wideo w storytel.,Storytel,195.82,2024-10-26 23:23,rozrywka,6,train
+654,kupiłem odżywka w Hebe,Hebe,106.95,2025-01-24 23:00,zdrowie_uroda,4,val
+538,adBlue samochodowy z bp!,BP,249.09,2025-04-21 00:46,pojazdy_paliwo,3,train
+1166,ubrania: pasek (eobuwie.pl) bez cukru!,eobuwie.pl,219.07,2024-10-06 22:03,odziez_obuwie,7,train
+135,zakup woda gazowana w Lewiatan.,Lewiatan,3.49,2025-05-13 20:13,napoje,0,train
+1241,podróż FlixBus – opłata za bagaż,FlixBus,89.41,2025-01-17 07:31,transport_publiczny,8,train
+741,apteka Hebe – krem do twarzy 2 szt.,Hebe,182.79,2025-08-31 05:20,zdrowie_uroda,4,train
+1205,bilet: bilet dobowy (FlixBus) premium,FlixBus,72.1,2024-11-02 13:16,transport_publiczny,8,train
+1495,rachunek za telewizja – Veolia,Veolia,148.34,2025-01-23 13:48,uslugi_oplaty,9,train
+181,zamówiłem kanapka przez Max Premium Burgers!,Max Premium Burgers,57.55,2025-07-21 18:44,jedzenie,1,train
+1382,abonament Orange: prąd duże!,Orange,266.69,2025-06-22 05:17,uslugi_oplaty,9,train
+25,butelka napój izotoniczny z Carrefour Online,Carrefour Online,2.66,2024-12-31 14:22,napoje,0,train
+914,rozrywka: abonament – Cinema City :),Cinema City,36.65,2025-05-14 09:17,rozrywka,6,train
+1381,opłata: hosting (canal+) 2 szt.!,Canal+,49.35,2025-01-02 18:33,uslugi_oplaty,9,val
+164,obiad: burger w Auchan!,Auchan,53.4,2025-09-06 17:57,jedzenie,1,train
+881,zamówiłem etui do telefonu w morele.net 2 szt.,Morele.net,46.18,2024-10-22 10:03,elektronika,5,train
+1270,ZTM Poznań – bilet semestralny,ZTM Poznań,43.68,2025-02-20 00:45,transport_publiczny,8,train
+124,kupiłem kefir w lidl!,Lidl,9.02,2025-07-06 10:45,napoje,0,train
+705,kosmetyki: żel pod prysznic – rossmann :),Rossmann,147.89,2025-03-05 09:34,zdrowie_uroda,4,train
+1012,kupiłem ebook w Helios!,Helios,136.6,2025-02-26 07:57,rozrywka,6,val
+129,zakup napój izotoniczny w lidl.,Lidl,6.95,2024-12-01 22:09,napoje,0,train
+127,wpadłem po woda gazowana do biedronka.,Biedronka,7.95,2025-09-18 12:57,napoje,0,train
+133,zakup kawa mrożona w Biedronka.,Biedronka,10.71,2025-03-07 02:32,napoje,0,train
+331,płyn do szyb z Lidl!,Lidl,52.88,2024-12-28 07:18,dom_chemia,2,train
+577,kupiłem paliwo Pb95 w AutoZone PL 1l!,AutoZone PL,35.79,2025-02-20 18:56,pojazdy_paliwo,3,train
+516,serwis/eksploatacja: płyn do spryskiwaczy – Shell duże.,Shell,347.05,2025-02-05 20:28,pojazdy_paliwo,3,val
+1342,przejazd PKP Intercity: bilet miesięczny 20l.,PKP Intercity,171.76,2024-12-03 12:39,transport_publiczny,8,train
+15,wpadłem po energetyk do Żabka Nano,Żabka Nano,13.32,2025-05-03 17:55,napoje,0,train
+1087,obuwie/odzież: koszula – reserved,Reserved,385.61,2025-01-18 19:36,odziez_obuwie,7,val
+494,żarówki H7 samochodowy z Circle K,Circle K,197.97,2025-05-24 12:03,pojazdy_paliwo,3,train
+707,Apteka Gemini: żel pod prysznic!,Apteka Gemini,46.26,2025-03-22 04:52,zdrowie_uroda,4,train
+514,zatankowałem olej silnikowy na BP 20l,BP,20.28,2025-03-13 21:39,pojazdy_paliwo,3,train
+874,kupiono pendrive 64GB – Apple Store,Apple Store,783.76,2024-10-31 17:18,elektronika,5,val
+447,kupiłem proszek do prania w Leroy Merlin :),Leroy Merlin,59.48,2025-06-19 20:34,dom_chemia,2,train
+585,Norauto – żarówki H7 do auta!,Norauto,157.68,2025-03-23 12:38,pojazdy_paliwo,3,train
+1312,FlixBus – bilet semestralny 20l :),FlixBus,112.03,2024-11-30 17:04,transport_publiczny,8,train
+1038,kupiłem gra wideo w Xbox.,Xbox,129.22,2025-08-01 13:35,rozrywka,6,train
+845,kupiono etui do telefonu – Apple Store.,Apple Store,705.26,2025-03-09 11:57,elektronika,5,train
+1232,bilet: przejazd (MPK Kraków) bez cukru.,MPK Kraków,85.0,2024-11-14 14:55,transport_publiczny,8,val
+608,kupiłem plasterki w Sephora,Sephora,8.79,2025-09-10 16:33,zdrowie_uroda,4,val
+1214,przejazd flixbus: bilet miesięczny!,FlixBus,100.62,2025-04-01 06:58,transport_publiczny,8,train
+1302,podróż FlixBus – przejazd,FlixBus,118.11,2025-04-24 10:02,transport_publiczny,8,train
+809,sprzęt: słuchawki (neonet) premium :),Neonet,164.84,2025-03-04 23:08,elektronika,5,train
+333,kupiłem proszek do prania w Lidl 20l,Lidl,68.24,2025-07-22 16:10,dom_chemia,2,train
+467,serwis/eksploatacja: paliwo ON – Amic 2 szt.!,Amic,156.9,2025-03-24 02:50,pojazdy_paliwo,3,val
+659,kosmetyki: szampon – Douglas.,Douglas,103.94,2025-02-15 14:25,zdrowie_uroda,4,train
+384,kupiłem płyn do szyb w Castorama.,Castorama,47.7,2025-01-14 13:32,dom_chemia,2,train
+386,papier toaletowy z Leroy Merlin :),Leroy Merlin,22.13,2025-02-07 04:44,dom_chemia,2,train
+156,kanapka sałatka w Biedronka premium!,Biedronka,25.33,2024-12-08 17:18,jedzenie,1,train
+254,kolacja pierogi kupiona w papa john's!,Papa John's,15.28,2024-12-27 23:16,jedzenie,1,train
+388,proszek do prania z lidl.,Lidl,61.14,2025-05-22 17:42,dom_chemia,2,train
+1179,ubrania: czapka (adidas).,Adidas,554.53,2025-05-28 01:42,odziez_obuwie,7,train
+1111,kupiłem sukienka w Adidas!,Adidas,323.45,2025-08-11 21:10,odziez_obuwie,7,train
+295,kolacja kanapka kupiona w biedronka :),Biedronka,29.27,2025-01-25 00:42,jedzenie,1,train
+540,Circle K – paliwo ON do auta :),Circle K,215.07,2024-10-08 20:11,pojazdy_paliwo,3,train
+1463,rachunek za telefon – canal+ duże!,Canal+,394.96,2025-06-09 02:29,uslugi_oplaty,9,train
+361,proszek do prania z Carrefour!,Carrefour,16.41,2025-08-27 13:09,dom_chemia,2,train
+1450,rachunek za hosting – PGNiG!,PGNiG,258.23,2025-01-21 08:53,uslugi_oplaty,9,train
+13,butelka napój izotoniczny z Netto.,Netto,14.62,2025-09-27 16:41,napoje,0,val
+1040,bilet/abonament: komiks (PlayStation Store) małe,PlayStation Store,103.45,2025-08-08 07:21,rozrywka,6,train
+379,płyn do szyb z hebe :),Hebe,54.61,2025-03-26 12:55,dom_chemia,2,val
+907,kupiłem planszówka w Multikino :),Multikino,97.91,2025-09-12 15:22,rozrywka,6,train
+126,butelka sok pomarańczowy z Żabka :),Żabka,7.83,2025-03-31 21:50,napoje,0,train
+1213,Polregio – bilet weekendowy,Polregio,183.31,2024-10-30 21:54,transport_publiczny,8,train
+1385,usługa: gaz – Plus (promocja),Plus,73.52,2025-06-18 10:56,uslugi_oplaty,9,train
+590,kupiłem adBlue w Circle K!,Circle K,29.08,2025-07-20 12:46,pojazdy_paliwo,3,train
+961,rozrywka: komiks – Storytel!,Storytel,52.47,2025-08-05 05:22,rozrywka,6,val
+382,leroy merlin – proszek do prania do domu :),Leroy Merlin,17.37,2025-02-02 19:52,dom_chemia,2,train
+1240,bolt – bilet semestralny,Bolt,106.23,2025-03-13 16:19,transport_publiczny,8,val
+1015,bilet/abonament: ebook (Netflix) :),Netflix,132.34,2025-05-01 11:10,rozrywka,6,train
+405,Drogeria Natura – płyn do szyb do domu.,Drogeria Natura,45.86,2024-10-10 10:01,dom_chemia,2,train
+975,subskrypcja Storytel: gra wideo,Storytel,157.77,2024-11-05 02:10,rozrywka,6,train
+395,chemia domowa: worki na śmieci – leroy merlin (promocja)!,Leroy Merlin,69.51,2025-04-11 00:51,dom_chemia,2,train
+1085,obuwie/odzież: pasek – House!,House,332.52,2025-03-22 04:33,odziez_obuwie,7,train
+1281,transport: przejazd – Jakdojade duże!,Jakdojade,272.0,2024-12-06 15:04,transport_publiczny,8,train
+657,kupiłem odżywka w rossmann małe!,Rossmann,65.38,2025-03-18 10:47,zdrowie_uroda,4,train
+793,akcesoria: mysz bezprzewodowa z x-kom.,x-kom,859.28,2024-12-25 11:29,elektronika,5,train
+163,obiad: pierogi w Max Premium Burgers :),Max Premium Burgers,32.01,2025-05-12 01:55,jedzenie,1,train
+103,wpadłem po woda gazowana do freshmarket 2 szt.!,Freshmarket,11.71,2025-02-23 10:39,napoje,0,train
+431,kupiłem ręczniki papierowe w Leroy Merlin!,Leroy Merlin,38.25,2024-10-12 18:07,dom_chemia,2,val
+478,Lotos – adBlue do auta :),Lotos,213.6,2025-03-28 12:43,pojazdy_paliwo,3,train
+1405,plus – abonament!,Plus,350.59,2025-04-29 00:00,uslugi_oplaty,9,val
+887,sprzęt: etui do telefonu (Morele.net).,Morele.net,878.06,2024-11-10 19:46,elektronika,5,train
+8,wpadłem po napój izotoniczny do Auchan!,Auchan,4.12,2025-03-23 05:28,napoje,0,train
+1458,rachunek za telefon – Poczta Polska.,Poczta Polska,204.07,2025-05-08 16:43,uslugi_oplaty,9,train
+188,obiad: pizza w Pizza Hut bez cukru.,Pizza Hut,32.31,2024-12-25 09:48,jedzenie,1,train
+381,Rossmann – żel do WC do domu.,Rossmann,29.57,2025-02-07 22:02,dom_chemia,2,train
+167,lidl – zupa na wynos.,Lidl,19.68,2025-04-23 10:34,jedzenie,1,train
+409,kupiłem papier toaletowy w Hebe.,Hebe,35.71,2025-08-13 08:32,dom_chemia,2,train
+285,Papa John's – pizza na wynos!,Papa John's,35.1,2025-04-07 23:21,jedzenie,1,train
+1443,abonament Play: przechowalnia paczek premium,Play,287.72,2025-04-02 20:20,uslugi_oplaty,9,train
+116,wpadłem po energetyk do Lewiatan.,Lewiatan,3.41,2025-06-05 23:26,napoje,0,val
+250,kolacja makaron kupiona w Max Premium Burgers.,Max Premium Burgers,21.6,2025-01-13 22:58,jedzenie,1,val
+1255,FlixBus – bilet weekendowy x2,FlixBus,169.58,2025-06-18 22:50,transport_publiczny,8,train
+217,kolacja makaron kupiona w carrefour.,Carrefour,56.52,2024-10-12 06:19,jedzenie,1,train
+1362,opłata: kurier (Plus)!,Plus,137.02,2025-01-11 22:46,uslugi_oplaty,9,train
+678,kosmetyki: płyn micelarny – Hebe 20l :),Hebe,61.6,2025-02-25 14:32,zdrowie_uroda,4,train
+1293,ZTM Warszawa – bilet miesięczny,ZTM Warszawa,50.15,2025-02-02 04:06,transport_publiczny,8,train
+944,rozrywka: abonament – Cinema City (promocja).,Cinema City,152.26,2025-03-13 16:08,rozrywka,6,train
+1283,bilet: bilet jednorazowy (PKP Intercity) 1l :),PKP Intercity,54.37,2025-10-02 05:10,transport_publiczny,8,train
+1194,Zara – buty sportowe :),Zara,572.53,2025-09-22 22:34,odziez_obuwie,7,train
+320,płyn do naczyń z Rossmann :),Rossmann,33.11,2025-03-12 11:47,dom_chemia,2,train
+145,lewiatan – herbata mrożona duże!,Lewiatan,12.42,2024-11-20 23:34,napoje,0,train
+1265,Uber – bilet dobowy!,Uber,105.45,2025-09-26 08:10,transport_publiczny,8,test
+699,apteka Drogeria Natura – plasterki.,Drogeria Natura,132.27,2025-05-04 22:30,zdrowie_uroda,4,train
+28,kupiłem tonik w Netto premium :),Netto,8.54,2025-01-05 09:24,napoje,0,train
+20,kupiłem cola w Carrefour!,Carrefour,9.65,2025-09-30 11:42,napoje,0,train
+155,kolacja makaron kupiona w Biedronka premium,Biedronka,49.04,2024-11-06 04:23,jedzenie,1,train
+179,kanapka pizza w żabka duże.,Żabka,23.94,2024-11-28 16:00,jedzenie,1,train
+486,płyn do spryskiwaczy samochodowy z Orlen x2!,Orlen,193.95,2024-11-30 01:22,pojazdy_paliwo,3,train
+1172,h&m – skarpety,H&M,273.29,2025-03-25 18:47,odziez_obuwie,7,test
+316,Castorama – papier toaletowy do domu.,Castorama,19.15,2024-11-26 22:15,dom_chemia,2,train
+134,kupiłem herbata mrożona w Lewiatan.,Lewiatan,3.35,2025-01-17 08:18,napoje,0,train
+765,"zamówiłem monitor 24"" w x-kom 2 szt..",x-kom,870.08,2025-08-08 09:12,elektronika,5,test
+363,chemia domowa: ręczniki papierowe – Hebe,Hebe,33.6,2024-11-03 08:49,dom_chemia,2,test
+153,kolacja wrap kupiona w Biedronka :),Biedronka,13.38,2025-04-10 16:22,jedzenie,1,val
+498,zatankowałem wycieraczki na circle k.,Circle K,70.84,2025-08-10 10:29,pojazdy_paliwo,3,test
+220,pizza hut – makaron na wynos x2!,Pizza Hut,35.83,2025-09-14 09:01,jedzenie,1,train
+264,kolacja pizza kupiona w Żabka premium!,Żabka,37.47,2025-03-17 16:30,jedzenie,1,train
+48,wpadłem po herbata mrożona do Auchan 1l :),Auchan,12.21,2024-11-26 18:07,napoje,0,test
+233,obiad: pierogi w McDonald's,McDonald's,37.06,2024-10-24 04:41,jedzenie,1,train
+1043,subskrypcja Cinema City: audiobook,Cinema City,159.88,2025-07-18 18:18,rozrywka,6,train
+653,DOZ.pl: maska do włosów 20l!,DOZ.pl,133.35,2025-10-03 12:45,zdrowie_uroda,4,test
+1365,usługa: prąd – Vectra 1l!,Vectra,268.2,2025-05-25 04:34,uslugi_oplaty,9,train
+174,max premium burgers – wrap na wynos.,Max Premium Burgers,50.3,2025-07-05 16:58,jedzenie,1,train
+1376,Vectra – telefon,Vectra,217.39,2025-01-14 11:51,uslugi_oplaty,9,test
+922,rozrywka: audiobook – Cinema City 1l :),Cinema City,67.29,2024-11-30 23:21,rozrywka,6,test
+171,kanapka zupa w mcdonald's małe,McDonald's,39.97,2025-06-01 20:01,jedzenie,1,test

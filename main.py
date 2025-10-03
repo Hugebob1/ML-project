@@ -6,21 +6,34 @@ from torchvision.datasets import ImageFolder
 import matplotlib.pyplot as plt
 import numpy as np
 import pandas as pd
-import timm
+from datasets import load_dataset, ClassLabel
+
+labels = ["napoje","jedzenie","dom_chemia","pojazdy_paliwo","zdrowie_uroda","elektronika","rozrywka","odziez_obuwie","transport_publiczny","uslugi_oplaty"]
+ds = load_dataset("json", data_files={
+    "train": "data_sets/validation/train.jsonl",
+    "validation": "data_sets/validation/val.jsonl",
+    "test": "data_sets/validation/test.jsonl"
+}, field=None)
 
 
-class PlayingCard(Dataset):
-    def __init__(self, data_dir, transform=None):
-        self.data = ImageFolder(root=data_dir, transform=transform)
+def to_features(example):
+    example["label"] = example["label_id"]
+    return example
+ds = ds.map(to_features)
+
+class PurchasesDataset(Dataset):
+    def __init__(self, path_jsonl, tokenizer=None, max_length=64, add_numeric=False):
+        self.samples = []
+        pass
 
     def __len__(self):
-        return len(self.data)
-    def __getitem__(self, index):
-        return self.data[index]
-    @property
-    def classes(self):
-        return self.data.classes
+        return len(self.samples)
 
-dataset = PlayingCard(data_dir="/kaggle/input/cards-image-datasetclassification/train")
+    def __getitem__(self, idx):
+        pass
 
-print(len(dataset))
+
+ds = ds.map(to_features)
+print(ds)
+
+
