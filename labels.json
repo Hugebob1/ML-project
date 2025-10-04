@@ -1,0 +1,42 @@
+[
+  {
+    "id": 0,
+    "label": "napoje"
+  },
+  {
+    "id": 1,
+    "label": "jedzenie"
+  },
+  {
+    "id": 2,
+    "label": "dom_chemia"
+  },
+  {
+    "id": 3,
+    "label": "pojazdy_paliwo"
+  },
+  {
+    "id": 4,
+    "label": "zdrowie_uroda"
+  },
+  {
+    "id": 5,
+    "label": "elektronika"
+  },
+  {
+    "id": 6,
+    "label": "rozrywka"
+  },
+  {
+    "id": 7,
+    "label": "odziez_obuwie"
+  },
+  {
+    "id": 8,
+    "label": "transport_publiczny"
+  },
+  {
+    "id": 9,
+    "label": "uslugi_oplaty"
+  }
+]
